@@ -1,0 +1,534 @@
+{
+  "topic": "Hobilerim ve Spor",
+  "reading_title": "Kütüphaneden Hobiye",
+  "reading": "Cumartesi günü Defne mahalle kütüphanesine gitti. Raflarda spor ve müzik kitapları buldu. Bir kitapta kemanın nasıl çalındığını gördü. Sonra arkadaşı Can ile bahçede resim yaptı. Can gökyüzünü, Defne ağaçları çizdi. İkisi de farklı etkinlikleri denemeyi seviyordu. Eve dönerken pazar günü birlikte bisiklete binmeye karar verdiler. Defne bu planı küçük defterine yazdı. Can yanına kaskını alacağını söyledi.",
+  "reading_count": 56,
+  "dictation_title": "Parkta İki Arkadaş",
+  "dictation": "Ece sabah çantasına bir kitap koydu. Parkta arkadaşı Arda ile buluştu. Önce yürüdüler ve çiçeklere baktılar. Arda fotoğraf makinesiyle bir kuşun fotoğrafını çekti. Sonra iki arkadaş bankta oturdu. Ece kitabını okudu, Arda sevdiği şarkıyı söyledi. Eve gitmeden önce yarın yapacaklarını konuştular. Ece yüzmek istiyordu ama Arda gitar çalmayı öğrenmek istiyordu. Birbirlerinin tercihlerini dikkatle dinlediler. Sonra el sallayıp ayrıldılar.",
+  "dictation_count": 58,
+  "questions": [
+    "Defne kütüphanede hangi kitapları buldu?",
+    "Can ile Defne hangi farklı şeyleri çizdi?",
+    "İki arkadaş pazar günü için neye karar verdi?"
+  ],
+  "chunks": [
+    [
+      "kitapları",
+      [
+        "kitap",
+        "lar",
+        "ı"
+      ]
+    ],
+    [
+      "ağaçları",
+      [
+        "ağaç",
+        "lar",
+        "ı"
+      ]
+    ],
+    [
+      "defterine",
+      [
+        "defter",
+        "i",
+        "ne"
+      ]
+    ],
+    [
+      "kaskını",
+      [
+        "kask",
+        "ı",
+        "nı"
+      ]
+    ]
+  ],
+  "bank": [
+    [
+      "Arda",
+      4
+    ],
+    [
+      "arkadaş",
+      1
+    ],
+    [
+      "arkadaşı",
+      1
+    ],
+    [
+      "ayrılmak",
+      1
+    ],
+    [
+      "bakmak",
+      1
+    ],
+    [
+      "bankta",
+      1
+    ],
+    [
+      "bir",
+      2
+    ],
+    [
+      "Birbirlerinin",
+      1
+    ],
+    [
+      "buluşmak",
+      1
+    ],
+    [
+      "dikkatle",
+      1
+    ],
+    [
+      "dinlemek",
+      1
+    ],
+    [
+      "Ece",
+      3
+    ],
+    [
+      "el",
+      1
+    ],
+    [
+      "Eve",
+      1
+    ],
+    [
+      "fotoğraf",
+      1
+    ],
+    [
+      "fotoğrafını",
+      1
+    ],
+    [
+      "gitar",
+      1
+    ],
+    [
+      "gitmek",
+      1
+    ],
+    [
+      "iki",
+      1
+    ],
+    [
+      "ile",
+      1
+    ],
+    [
+      "istemek",
+      2
+    ],
+    [
+      "kitabını",
+      1
+    ],
+    [
+      "kitap",
+      1
+    ],
+    [
+      "konuşmak",
+      1
+    ],
+    [
+      "koymak",
+      1
+    ],
+    [
+      "kuşun",
+      1
+    ],
+    [
+      "makinesiyle",
+      1
+    ],
+    [
+      "okumak",
+      1
+    ],
+    [
+      "oturmak",
+      1
+    ],
+    [
+      "Parkta",
+      1
+    ],
+    [
+      "sabah",
+      1
+    ],
+    [
+      "sallamak",
+      1
+    ],
+    [
+      "sevmek",
+      1
+    ],
+    [
+      "Sonra",
+      2
+    ],
+    [
+      "söylemek",
+      1
+    ],
+    [
+      "tercihlerini",
+      1
+    ],
+    [
+      "yapmak",
+      1
+    ],
+    [
+      "yarın",
+      1
+    ],
+    [
+      "yürümek",
+      1
+    ],
+    [
+      "yüzmek",
+      1
+    ],
+    [
+      "çalmak",
+      1
+    ],
+    [
+      "çantasına",
+      1
+    ],
+    [
+      "çekmek",
+      1
+    ],
+    [
+      "çiçeklere",
+      1
+    ],
+    [
+      "Önce",
+      1
+    ],
+    [
+      "önce",
+      1
+    ],
+    [
+      "öğrenmek",
+      1
+    ],
+    [
+      "şarkıyı",
+      1
+    ]
+  ],
+  "mapping": [
+    {
+      "word": "Ece",
+      "lemma": "Ece",
+      "excluded": false
+    },
+    {
+      "word": "sabah",
+      "lemma": "sabah",
+      "excluded": false
+    },
+    {
+      "word": "çantasına",
+      "lemma": "çantasına",
+      "excluded": false
+    },
+    {
+      "word": "bir",
+      "lemma": "bir",
+      "excluded": false
+    },
+    {
+      "word": "kitap",
+      "lemma": "kitap",
+      "excluded": false
+    },
+    {
+      "word": "koydu",
+      "lemma": "koymak",
+      "excluded": false
+    },
+    {
+      "word": "Parkta",
+      "lemma": "Parkta",
+      "excluded": false
+    },
+    {
+      "word": "arkadaşı",
+      "lemma": "arkadaşı",
+      "excluded": false
+    },
+    {
+      "word": "Arda",
+      "lemma": "Arda",
+      "excluded": false
+    },
+    {
+      "word": "ile",
+      "lemma": "ile",
+      "excluded": false
+    },
+    {
+      "word": "buluştu",
+      "lemma": "buluşmak",
+      "excluded": false
+    },
+    {
+      "word": "Önce",
+      "lemma": "Önce",
+      "excluded": false
+    },
+    {
+      "word": "yürüdüler",
+      "lemma": "yürümek",
+      "excluded": false
+    },
+    {
+      "word": "ve",
+      "lemma": "ve",
+      "excluded": true
+    },
+    {
+      "word": "çiçeklere",
+      "lemma": "çiçeklere",
+      "excluded": false
+    },
+    {
+      "word": "baktılar",
+      "lemma": "bakmak",
+      "excluded": false
+    },
+    {
+      "word": "Arda",
+      "lemma": "Arda",
+      "excluded": false
+    },
+    {
+      "word": "fotoğraf",
+      "lemma": "fotoğraf",
+      "excluded": false
+    },
+    {
+      "word": "makinesiyle",
+      "lemma": "makinesiyle",
+      "excluded": false
+    },
+    {
+      "word": "bir",
+      "lemma": "bir",
+      "excluded": false
+    },
+    {
+      "word": "kuşun",
+      "lemma": "kuşun",
+      "excluded": false
+    },
+    {
+      "word": "fotoğrafını",
+      "lemma": "fotoğrafını",
+      "excluded": false
+    },
+    {
+      "word": "çekti",
+      "lemma": "çekmek",
+      "excluded": false
+    },
+    {
+      "word": "Sonra",
+      "lemma": "Sonra",
+      "excluded": false
+    },
+    {
+      "word": "iki",
+      "lemma": "iki",
+      "excluded": false
+    },
+    {
+      "word": "arkadaş",
+      "lemma": "arkadaş",
+      "excluded": false
+    },
+    {
+      "word": "bankta",
+      "lemma": "bankta",
+      "excluded": false
+    },
+    {
+      "word": "oturdu",
+      "lemma": "oturmak",
+      "excluded": false
+    },
+    {
+      "word": "Ece",
+      "lemma": "Ece",
+      "excluded": false
+    },
+    {
+      "word": "kitabını",
+      "lemma": "kitabını",
+      "excluded": false
+    },
+    {
+      "word": "okudu",
+      "lemma": "okumak",
+      "excluded": false
+    },
+    {
+      "word": "Arda",
+      "lemma": "Arda",
+      "excluded": false
+    },
+    {
+      "word": "sevdiği",
+      "lemma": "sevmek",
+      "excluded": false
+    },
+    {
+      "word": "şarkıyı",
+      "lemma": "şarkıyı",
+      "excluded": false
+    },
+    {
+      "word": "söyledi",
+      "lemma": "söylemek",
+      "excluded": false
+    },
+    {
+      "word": "Eve",
+      "lemma": "Eve",
+      "excluded": false
+    },
+    {
+      "word": "gitmeden",
+      "lemma": "gitmek",
+      "excluded": false
+    },
+    {
+      "word": "önce",
+      "lemma": "önce",
+      "excluded": false
+    },
+    {
+      "word": "yarın",
+      "lemma": "yarın",
+      "excluded": false
+    },
+    {
+      "word": "yapacaklarını",
+      "lemma": "yapmak",
+      "excluded": false
+    },
+    {
+      "word": "konuştular",
+      "lemma": "konuşmak",
+      "excluded": false
+    },
+    {
+      "word": "Ece",
+      "lemma": "Ece",
+      "excluded": false
+    },
+    {
+      "word": "yüzmek",
+      "lemma": "yüzmek",
+      "excluded": false
+    },
+    {
+      "word": "istiyordu",
+      "lemma": "istemek",
+      "excluded": false
+    },
+    {
+      "word": "ama",
+      "lemma": "ama",
+      "excluded": true
+    },
+    {
+      "word": "Arda",
+      "lemma": "Arda",
+      "excluded": false
+    },
+    {
+      "word": "gitar",
+      "lemma": "gitar",
+      "excluded": false
+    },
+    {
+      "word": "çalmayı",
+      "lemma": "çalmak",
+      "excluded": false
+    },
+    {
+      "word": "öğrenmek",
+      "lemma": "öğrenmek",
+      "excluded": false
+    },
+    {
+      "word": "istiyordu",
+      "lemma": "istemek",
+      "excluded": false
+    },
+    {
+      "word": "Birbirlerinin",
+      "lemma": "Birbirlerinin",
+      "excluded": false
+    },
+    {
+      "word": "tercihlerini",
+      "lemma": "tercihlerini",
+      "excluded": false
+    },
+    {
+      "word": "dikkatle",
+      "lemma": "dikkatle",
+      "excluded": false
+    },
+    {
+      "word": "dinlediler",
+      "lemma": "dinlemek",
+      "excluded": false
+    },
+    {
+      "word": "Sonra",
+      "lemma": "Sonra",
+      "excluded": false
+    },
+    {
+      "word": "el",
+      "lemma": "el",
+      "excluded": false
+    },
+    {
+      "word": "sallayıp",
+      "lemma": "sallamak",
+      "excluded": false
+    },
+    {
+      "word": "ayrıldılar",
+      "lemma": "ayrılmak",
+      "excluded": false
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "stages": 8,
+  "minimum_minutes": 170,
+  "cards": 24,
+  "advanced_tasks": 7,
+  "group_tasks": 5,
+  "questions": 29,
+  "pdfs": 32,
+  "links_checked": 117,
+  "link_errors": [],
+  "pdf_geometry_errors": [],
+  "main_student_one_A4": true,
+  "three_cloze_forms_one_A4": true,
+  "reading_words": 56,
+  "dictation_words": 58,
+  "dictation_pool_complete": true,
+  "approved_media_unchanged": true,
+  "video_range_requests": true,
+  "browser_tests": [
+    "individual and bulk TR/FR controls",
+    "song cloze answer/check and object variant",
+    "automatic video pause before model answer",
+    "interview form",
+    "7 advanced menu items and complete dictation in interface",
+    "5 group tasks",
+    "TR/FR plan switching",
+    "18x18 wordsearch selects word successfully"
+  ]
+}

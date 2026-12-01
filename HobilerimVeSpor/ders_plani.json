@@ -1,0 +1,268 @@
+{
+  "title": "Hobilerim ve Spor",
+  "subtitle": "Ela’nın Hobi Defteri",
+  "lesson_number": 7,
+  "checked_date": "2026-12-01",
+  "duration_minutes": 180,
+  "stage_minimum_sum": 170,
+  "sections": [
+    {
+      "id": "cerceve",
+      "title_tr": "Genel bilgiler",
+      "title_fr": "Informations générales",
+      "rows": [
+        {
+          "tr_title": "Konu ve iletişim görevi",
+          "tr": "Hobilerim ve Spor: kendi ilgi alanını söylemek, arkadaşını tanımak ve birlikte bir etkinliğe karar vermek.",
+          "fr_title": "Thème et tâche finale",
+          "fr": "Mes loisirs et le sport : exprimer ses goûts, découvrir ceux d’un camarade et choisir ensemble une activité."
+        },
+        {
+          "tr_title": "Hedef grup",
+          "tr": "EILE Türkçe, CE1–CM2 karma sınıf. Evde Türkçe duyma, sözlü anlatım ve okuryazarlık düzeyleri ayrı gözlenir.",
+          "fr_title": "Public",
+          "fr": "Groupe EILE turc du CE1 au CM2. La compréhension familiale, l’expression orale et la littératie sont observées séparément."
+        },
+        {
+          "tr_title": "Süre ve düzen",
+          "tr": "180 dakikalık esnek dizi, haftalık 90 dakikalık iki buluşmaya yayılabilir. Sekiz aşamanın alt sınırları toplamı 170 dakikadır; üst sınırlar zorunlu toplam değildir.",
+          "fr_title": "Durée et organisation",
+          "fr": "Séquence modulable de 180 minutes, répartissable sur deux rencontres de 90 minutes. Le total des durées minimales est de 170 minutes ; les maxima ne constituent pas une obligation."
+        },
+        {
+          "tr_title": "Başlangıç ve ön bilgi",
+          "tr": "Öğrenciler altı görselden bildiklerini söyler. Bilmediği sözcükler henüz yanlış sayılmaz. Renk, top, çiçek ve defter gibi tanıdık öğeler yeni eylemlerle kullanılır.",
+          "fr_title": "Point de départ",
+          "fr": "Les élèves nomment ce qu’ils connaissent parmi six images. Les mots inconnus ne sont pas encore des erreurs. Des éléments familiers servent à exprimer de nouvelles actions."
+        },
+        {
+          "tr_title": "Ana kaynaklar",
+          "tr": "Ela’nın Hobi Defteri: hikâye ve 29 soru; Çiz, Oku, Çal, Söyle!: şarkı videosu; 24 görsel kart, öğrenci A4’leri ve konuya özgü görev formları.",
+          "fr_title": "Supports principaux",
+          "fr": "Le carnet de loisirs d’Ela : récit et 29 questions ; chanson illustrée ; 24 cartes, fiches A4 et supports propres aux tâches."
+        }
+      ]
+    },
+    {
+      "id": "kazanimlar",
+      "title_tr": "Kazanımlar ve dil içeriği",
+      "title_fr": "Objectifs et contenus langagiers",
+      "rows": [
+        {
+          "tr_title": "Dinleme",
+          "tr": "Seçilen 8–12 temel etkinliği duyduğunda görselini gösterir. Beş enstrümanı ve diğer sporları sınıfın hızına göre tekrar ederek tanır.",
+          "fr_title": "Compréhension orale",
+          "fr": "Montrer l’image correspondant à 8–12 activités retenues. Découvrir puis revoir les cinq instruments et les autres sports au rythme du groupe."
+        },
+        {
+          "tr_title": "Sözlü anlatım",
+          "tr": "En az iki tercihini “Ben … yapmayı seviyorum.” ile söyler. Öğrenmek istediği bir etkinliği belirtir.",
+          "fr_title": "Expression orale",
+          "fr": "Exprimer au moins deux goûts avec « Ben … yapmayı seviyorum. » et nommer une activité que l’on souhaite apprendre."
+        },
+        {
+          "tr_title": "Etkileşim",
+          "tr": "“Ne yapmayı seviyorsun?” diye sorar, cevabı dinler; davete olumlu yanıt veya nazik bir alternatif verir.",
+          "fr_title": "Interaction",
+          "fr": "Interroger un camarade sur ses goûts, écouter sa réponse et accepter une invitation ou proposer poliment une alternative."
+        },
+        {
+          "tr_title": "Okuma ve yazma",
+          "tr": "Görsel ve eylem ifadesini eşleştirir; A4 boşluklarına sözcük, görüşme formuna kısa not, hobi defterine modelle iki cümle yazar. Şarkının kendi aşamasında eksik sözcükleri dinleyerek tamamlar.",
+          "fr_title": "Lecture et écriture",
+          "fr": "Associer images et expressions ; écrire des mots, de brèves notes et deux phrases guidées. Dans l’étape chanson, écouter pour compléter les mots manquants."
+        },
+        {
+          "tr_title": "Dilsel aracılık",
+          "tr": "Görsel, jest veya gerektiğinde kısa Fransızca destekle bir görevi eşine açıklar; arkadaşının bir tercihini Türkçe aktarır.",
+          "fr_title": "Médiation",
+          "fr": "Expliquer une consigne à l’aide d’images, de gestes ou d’un bref appui en français ; rapporter en turc un goût de son camarade."
+        },
+        {
+          "tr_title": "Sözcük ve yapılar",
+          "tr": "Hobiler, sporlar ve beş enstrüman; sevmek, istemek, yapmak, oynamak, çalmak. “Benimle … yapmak ister misin?”, “Evet, isterim.”, “Şimdi … yapmak istiyorum.”",
+          "fr_title": "Lexique et structures",
+          "fr": "Loisirs, sports et cinq instruments ; verbes aimer, vouloir, faire, jouer. Formules d’invitation, d’acceptation et de choix alternatif."
+        },
+        {
+          "tr_title": "Telaffuz ve vurgu",
+          "tr": "Türkçe ünlüler, ç/ş/ğ ve doğal hece uzunluğu çalışılır. Enstrüman adları, soru tonlaması, hitap ve duraklar kısa modellerle tekrar edilir.",
+          "fr_title": "Prononciation et prosodie",
+          "fr": "Reprendre les voyelles turques, ç/ş/ğ, la durée naturelle des syllabes, les noms d’instruments et l’intonation interrogative à partir de modèles courts."
+        },
+        {
+          "tr_title": "Kavramsal açıklık",
+          "tr": "Spor bir hobi olabilir; kartlar birbirini dışlayan iki sınıf olarak ayrılmaz. Tercihler iyi–kötü sırasına konmaz.",
+          "fr_title": "Clarté conceptuelle",
+          "fr": "Un sport peut être un loisir ; les cartes ne forment pas deux catégories exclusives. Les goûts ne sont pas classés en bons ou mauvais."
+        }
+      ]
+    },
+    {
+      "id": "akis",
+      "title_tr": "Ders akışı",
+      "title_fr": "Déroulement de la séquence",
+      "rows": [
+        {
+          "tr_title": "Hazırlık ve hobileri keşfet",
+          "tr": "Tahmini 5–10 dakika. Bildiği etkinlikleri adlandırır; sevdiği bir şeyi söyler. Yalnız görselleri açın. “Ne yapıyor?” ve “Sen bunu sever misin?” sorularını sorun.",
+          "fr_title": "Préparer et découvrir",
+          "fr": "Durée estimée : 5–10 minutes. Activer les mots connus avec les images et exprimer un premier goût."
+        },
+        {
+          "tr_title": "Hikâyeyi izle, durdur ve konuş",
+          "tr": "Tahmini 30–45 dakika. Duyduğu hobi ve sporları görselle ilişkilendirir; soruya kısa cevap verir. Ela’nın defterine ne yazabileceğini tahmin ettirin.",
+          "fr_title": "Regarder, interrompre et échanger",
+          "fr": "Durée estimée : 30–45 minutes. Anticiper le carnet, regarder le récit et répondre avant la réponse modèle. Nommer la lutte et le tir à l’arc à partir d’images."
+        },
+        {
+          "tr_title": "Eşleştir, boya ve anlat",
+          "tr": "Tahmini 20–25 dakika. Görseli eylemle eşleştirir ve bir cümle kurar. Ekrandaki görsele uygun eylemi seçtirin; ardından “Ela resim yapıyor.” gibi tam cümle isteyin.",
+          "fr_title": "Associer, colorier et décrire",
+          "fr": "Durée estimée : 20–25 minutes. Choisir l’expression correspondant à l’image, puis produire une phrase ; colorier les objets et créer une petite illustration."
+        },
+        {
+          "tr_title": "Benim hobi defterim",
+          "tr": "Tahmini 40–50 dakika. İki tercihini ve bir öğrenme isteğini çizerek ve yazarak anlatır. Hobi defteri formunda iki sevdiği etkinliği ve öğrenmek istediği bir şeyi seçtirin.",
+          "fr_title": "Créer mon carnet de loisirs",
+          "fr": "Durée estimée : 40–50 minutes. Dessiner deux goûts et un souhait d’apprentissage, écrire avec un modèle et inviter un camarade."
+        },
+        {
+          "tr_title": "Şarkıya sesinle ve hareketle katıl",
+          "tr": "Tahmini 10–15 dakika. Hedef sözcüğü duyup gösterir; kısa sözleri tamamlar. Nakaratta çiz, oku, çal ve söyle hareketlerini kartla veya küçük jestlerle gösterin.",
+          "fr_title": "Chanter, montrer et participer",
+          "fr": "Durée estimée : 10–15 minutes. Associer mots et gestes ; chanter le refrain ; compléter brièvement les mots manquants à l’écoute puis vérifier."
+        },
+        {
+          "tr_title": "Hobi defterinde sözcük avı",
+          "tr": "Tahmini 20–25 dakika. Hedef adları, kahramanları ve hikâye nesnelerini okur. Sözcük bankasındaki Türkçe sözcüğü okuyun; gerekirse Fransızcadan destek alın.",
+          "fr_title": "Chercher les mots du carnet",
+          "fr": "Durée estimée : 20–25 minutes. Lire, trouver les mots dans la grille et les réutiliser dans une phrase liée au récit."
+        },
+        {
+          "tr_title": "Arkadaşını tanı, birlikte bir etkinlik seç",
+          "tr": "Tahmini 30–40 dakika. Tercih sorar, cevabı kaydeder ve ortak bir davet oluşturur. Görüşme formunu açın. “Ne yapmayı seviyorsun?” ve “Ne öğrenmek istiyorsun?” diye sorun.",
+          "fr_title": "Interroger un camarade et choisir ensemble",
+          "fr": "Durée estimée : 30–40 minutes. Poser deux questions, noter les réponses, en rapporter une et formuler une invitation commune."
+        },
+        {
+          "tr_title": "Seç, paylaş ve çıkış bileti",
+          "tr": "Tahmini 15–20 dakika. İki tercihini ve öğrenme isteğini söyleyerek kendi ilerlemesini fark eder. Sevdiği iki etkinliği ve bir öğrenme isteğini kısa cümlelerle paylaşsın.",
+          "fr_title": "Partager et faire le bilan",
+          "fr": "Durée estimée : 15–20 minutes. Présenter ses choix, compléter le billet de sortie et repérer le prochain petit objectif."
+        }
+      ]
+    },
+    {
+      "id": "uyarlama",
+      "title_tr": "Düzeye ve ihtiyaca göre uyarlama",
+      "title_fr": "Différenciation et accessibilité",
+      "rows": [
+        {
+          "tr_title": "Başlangıç düzeyi",
+          "tr": "Önce 6–8 kart, görsel ve jest; sonra sözcük ve kısa model. Kopyalama veya karttan seçim kabul edilir.",
+          "fr_title": "Débutants",
+          "fr": "Commencer avec 6–8 images et des gestes, puis des mots et un modèle court. Autoriser la copie ou le choix d’une carte."
+        },
+        {
+          "tr_title": "Daha güçlü Türkçe",
+          "tr": "Tercih gerekçesi, öneri, rol okuma ve yeni diyaloglar seçilir. Tek Okuma ve Dikte etkinliğinde birbirinden farklı 56 ve 58 kelimelik iki metin vardır. Sözcükler sade biçimde parçalı okunur.",
+          "fr_title": "Turc plus avancé",
+          "fr": "Choisir justification, recommandation, lecture dialoguée et nouveau dialogue. Une seule activité Lecture et dictée propose deux textes distincts de 56 et 58 mots ; les mots sont lus par petits segments simples."
+        },
+        {
+          "tr_title": "Katılım seçenekleri",
+          "tr": "Hareket yerine kart gösterme, sözlü cevap yerine işaret etme veya eşle söyleme seçilebilir. Ekran yazıları ve ses tekrarları gereksinime göre kullanılır.",
+          "fr_title": "Modalités de participation",
+          "fr": "Remplacer le geste par une carte, autoriser le pointage ou une réponse avec un pair ; adapter l’affichage et les répétitions."
+        },
+        {
+          "tr_title": "Etkinlik güvenliği ve seçim",
+          "tr": "Güreş ve okçuluk bilgi ve görsel tanıma içindir. Spor uygulaması ve fiziksel performans değerlendirmesi yapılmaz; yalnız küçük sınıf jestleri kullanılır. İleri ve beş grup alternatifi ana 180 dakikaya otomatik eklenmez.",
+          "fr_title": "Choix et cadre des activités",
+          "fr": "Lutte et tir à l’arc : information et reconnaissance visuelle, sans pratique ni évaluation physique. Les gestes restent modestes. Les alternatives avancées et collectives sont choisies hors du déroulement obligatoire."
+        }
+      ]
+    },
+    {
+      "id": "degerlendirme",
+      "title_tr": "Değerlendirme",
+      "title_fr": "Évaluation",
+      "rows": [
+        {
+          "tr_title": "Başarı göstergeleri",
+          "tr": "Seçilen altı görselden en az dördünü adlandırma veya eşleştirme; iki tercih ve bir öğrenme isteği belirtme; bir soru sorup uygun cevap verme. Bunlar yerel ölçütlerdir.",
+          "fr_title": "Indicateurs de réussite",
+          "fr": "Nommer ou associer au moins quatre images sur six retenues ; exprimer deux goûts et un souhait ; poser une question et répondre de façon pertinente. Ce sont des repères locaux."
+        },
+        {
+          "tr_title": "Kanıtlar",
+          "tr": "Öğrenci sözcük sayfası, hobi defteri, görüşme notu, çıkış bileti ve öğretmenin kaydettiği gerçek örnek cümleler birlikte incelenir.",
+          "fr_title": "Traces",
+          "fr": "Croiser la fiche de mots, le carnet, les notes d’entretien, le billet de sortie et des exemples réels de phrases relevés."
+        },
+        {
+          "tr_title": "Destek düzeyi",
+          "tr": "Yoğun destek, modelle, bağımsız, yeni duruma aktararak biçiminde not alınır. Yazım ile sözlü iletişim ayrı gözlenir.",
+          "fr_title": "Degré d’aide",
+          "fr": "Noter : aide importante, avec modèle, autonome, transfert. Observer séparément l’écrit et la communication orale."
+        },
+        {
+          "tr_title": "İlerleme",
+          "tr": "Geri bildirimden sonra bir küçük hedef seçilir. Bu dizinin bitmesi resmî A1 yeterliği veya sertifikası kazanıldığı anlamına gelmez.",
+          "fr_title": "Progression",
+          "fr": "Choisir un petit objectif après retour. La fin de cette séquence ne vaut ni attestation officielle ni certification du niveau A1."
+        }
+      ]
+    },
+    {
+      "id": "kaynaklar",
+      "title_tr": "Program dayanakları ve materyaller",
+      "title_fr": "Références et supports",
+      "rows": [
+        {
+          "tr_title": "EILE bağlamı",
+          "tr": "EILE’nin CE1–CM2 ve heterojen gruplar çerçevesi dikkate alınır. Haftalık 90 dakika ve CM2 sonundaki A1 yönelimi bu kısa diziden daha uzun bir öğrenme sürecine aittir.",
+          "fr_title": "Cadre EILE",
+          "fr": "Prendre en compte le CE1–CM2 et les groupes hétérogènes. L’horaire de 90 minutes et la visée A1 en fin de CM2 s’inscrivent dans un parcours plus long que cette séquence."
+        },
+        {
+          "tr_title": "Temel becerilerle ilişki",
+          "tr": "Dil, sanat ve beden ifadeleri: 1. alan; araç kullanma ve ortak proje: 2. alan; dinleme ve tercihlere saygı: 3. alan; kültürel etkinlikleri tanıma: 5. alan.",
+          "fr_title": "Liens avec le socle commun",
+          "fr": "Domaine 1 : langages ; domaine 2 : outils et projet ; domaine 3 : écoute et respect des choix ; domaine 5 : découverte d’activités culturelles."
+        },
+        {
+          "tr_title": "MEB konu çerçevesi",
+          "tr": "2026 Türkçe ve Türk Kültürü programında 2. ve 3. seviyelerde spor; 3. seviyede ilgi alanları ile öneri ve onay başlıkları kullanılır. DersAI 7. ders, programın 7. seviyesi değildir.",
+          "fr_title": "Cadre thématique turc",
+          "fr": "Le programme turc 2026 propose les sports aux niveaux 2 et 3, les centres d’intérêt et les propositions au niveau 3. Le cours 7 de DersAI ne correspond pas au niveau 7 du programme."
+        },
+        {
+          "tr_title": "Materyal eşleşmesi",
+          "tr": "Her aşamanın öğrenci formu kendi bölümünde açılır. Ana öğrenci sözcük sayfası tek A4’tür. Şarkı boşluk formları bütün tekrarlı sözleri tek A4’te iki sütunda verir.",
+          "fr_title": "Cohérence des supports",
+          "fr": "Les fiches sont accessibles depuis leur étape. La fiche de mots tient sur une A4. Les fiches de chanson conservent les refrains répétés sur une seule A4 en deux colonnes."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "EILE : circulaire du 1 septembre 2025",
+      "url": "https://www.education.gouv.fr/bo/2025/Hebdo33/MENE2517055C"
+    },
+    {
+      "title": "Éduscol : école élémentaire et EILE",
+      "url": "https://eduscol.education.gouv.fr/5229/l-ecole-elementaire"
+    },
+    {
+      "title": "Socle commun : domaines de formation",
+      "url": "https://www.education.gouv.fr/le-socle-commun-de-connaissances-de-competences-et-de-culture-12512"
+    },
+    {
+      "title": "MEB : Türkçe ve Türk Kültürü 2026, s. 11, 13–15",
+      "url": "https://yyegm.meb.gov.tr/meb_iys_dosyalar/2026_08/6a7c341ca72d5892563357_22_07_turkce_ve_turk_kulturu.pdf"
+    }
+  ]
+}

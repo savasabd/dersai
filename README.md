@@ -2,12 +2,15 @@
 
 Hikâye, şarkı, etkileşimli etkinlikler ve yazdırılabilir materyallerle Türkçe öğretimi.
 
-**[Ana sayfayı aç](https://savasabd.github.io/dersai/)** · [36 derslik liste](https://savasabd.github.io/dersai/dersler.html)
+**[Ana sayfayı aç](https://savasabd.github.io/dersai/)** · [28 derslik liste](https://savasabd.github.io/dersai/dersler.html)
 
 ## Hazır dersler
 
 - **[Renkler](https://savasabd.github.io/dersai/Renkler/index.html)** — Renklerini Kaybeden Köy. Hikâye, şarkı, sekiz aşamalı sınıf akışı, TR/FR renk kartları, A4 materyaller ve ileri alternatifler.
 - **[Sayılar](https://savasabd.github.io/dersai/Sayilar/index.html)** — Bay Numara ve Şenlik Treni. Hikâye, şarkı, sekiz aşamalı akış, sayı tahmin oyunu, sayı kartları, 35 sözcüklük bulmaca, A4 formlar ve ileri alternatifler.
+
+- **[Oyunlar ve Oyuncaklar](https://savasabd.github.io/dersai/OyunlarVeOyuncaklar/index.html)** — Oyun Sandığının Sırrı.
+- **[Hobilerim ve Spor](https://savasabd.github.io/dersai/HobilerimVeSpor/index.html)** — Ela’nın Hobi Defteri. Hikâye, şarkı, 24 kart, sekiz aşama, ileri ve grup alternatifleri, TR/FR ders planı.
 
 ## Depo düzeni
 
@@ -19,9 +22,11 @@ README.md         Projeyi kullanma ve yayımlama bilgileri
 .nojekyll         GitHub Pages statik yayın ayarı
 Renkler/          Renkler dersine ait bütün sayfalar, video ve materyaller
 Sayilar/          Sayılar dersine ait bütün sayfalar, video ve materyaller
+OyunlarVeOyuncaklar/ Oyunlar ve Oyuncaklar dersi
+HobilerimVeSpor/   Hobilerim ve Spor dersi
 ```
 
-Yeni dersler kendi klasörlerine eklenir; ana sayfadaki ders listesinde açılır. Hazır iki ders, toplam 36 konuluk planın parçasıdır.
+Yeni dersler kendi klasörlerine eklenir; ana sayfadaki ders listesinde açılır. Hazır dört ders, toplam 28 konuluk planın parçasıdır.
 
 ## Kullanma
 
