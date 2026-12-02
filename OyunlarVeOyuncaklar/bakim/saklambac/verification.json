@@ -1,0 +1,23 @@
+{
+  "corrected_intervals_frames": [
+    [
+      6023,
+      6407
+    ],
+    [
+      8885,
+      8944
+    ],
+    [
+      12134,
+      12234
+    ],
+    [
+      13274,
+      13367
+    ]
+  ],
+  "audio_unchanged": true,
+  "frames": 16193,
+  "description": "Only the counting child rectangle is replaced; exactly two hands covering the eyes."
+}
