@@ -1,0 +1,24 @@
+name: Apply saklambac visual correction
+on:
+  push:
+    branches: [main]
+    paths: ['OyunlarVeOyuncaklar/bakim/saklambac/apply_fix.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  correct:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ensure FFmpeg
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Apply four reviewed visual patches and verify unchanged audio
+        run: python OyunlarVeOyuncaklar/bakim/saklambac/apply_fix.py
+      - name: Publish corrected video
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add OyunlarVeOyuncaklar/media/hikaye.mp4 OyunlarVeOyuncaklar/*.html OyunlarVeOyuncaklar/bakim/saklambac/verification.json
+          git commit -m 'Fix duplicated arms in all hide-and-seek counting shots'
+          git push
