@@ -19,3 +19,6 @@ Her aşamada doğrudan A4 PDF bağlantıları bulunur. Şarkıda üç eksik söz
 - `onayli_medya.json`: kaynak sesli videoların SHA256 kayıtları.
 
 Bu klasör GitHub Pages üzerinde sunucusuz çalışır. Mevcut Renkler ve Sayılar klasörlerine dokunulmadı. Yerel önizleme için bu klasördeki `Dersi_Ac.cmd` açılabilir. Başlatıcı videolarda ileri/geri atlamayı destekleyen yalnızca yerel bir sunucu kullanır; GitHub Pages için Python gerekmez.
+
+
+2 Aralık 2026: Saklambaçta gözlerini kapatan çocuğun fazladan görünen kolları, dört kullanımın tamamında düzeltildi. Video süresi ve ses kaydı korundu.
