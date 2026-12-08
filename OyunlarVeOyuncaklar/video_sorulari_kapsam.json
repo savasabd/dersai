@@ -1,0 +1,14 @@
+{
+  "questions": 25,
+  "A4_order_matches": true,
+  "story_prefix_preserved_seconds": 528.4166666666666,
+  "duration": 846.0,
+  "generated_voices": "Existing approved local character voices; only missing review turns generated",
+  "song_unchanged": true,
+  "asr": {
+    "new_recordings_checked": 34,
+    "targeted_revisions_checked": 7,
+    "revision_transcript_exact": true,
+    "method": "Local Whisper large-v3-turbo transcription and word-aligned review; not a claim of human listening."
+  }
+}

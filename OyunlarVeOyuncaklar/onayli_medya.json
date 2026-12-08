@@ -1,1 +1,10 @@
-[{"file": "media\\hikaye.mp4", "sha256": "32444a8b5f2b6dcd245d411be8fd436ba5471773f9afad5ff601c0dfaf3a22a2"}, {"file": "media\\sarki.mp4", "sha256": "8d150f685307992355aa87f94833021062c3882baab970f672eb6cc61b2c950b"}]
+[
+  {
+    "file": "media\\hikaye.mp4",
+    "sha256": "4fdde16152730d310405c0ae1d6777ef792d76c1d11670cc91b0e099e6716edd"
+  },
+  {
+    "file": "media\\sarki.mp4",
+    "sha256": "8d150f685307992355aa87f94833021062c3882baab970f672eb6cc61b2c950b"
+  }
+]

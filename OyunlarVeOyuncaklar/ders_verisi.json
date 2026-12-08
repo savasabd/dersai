@@ -1320,81 +1320,229 @@
   ],
   "stops": [
     {
-      "id": 78,
-      "time": 533.82,
-      "prompt": "Şimdi oyun sandığını birlikte hatırlayalım! Hangi oyuncak rüzgârla havada süzülür?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Uçurtma! Uçurtmayı rüzgâr havada tutar."
+      "id": 200,
+      "time": 531.3,
+      "prompt": "Pofuduk gibi yumuşak olan bu oyuncağın adı ne?",
+      "followup": "A4 sayfasındaki 1. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak ayı! Oyuncak ayıya sarılabiliriz.",
+      "card_id": "bear",
+      "card_number": 1
     },
     {
-      "id": 80,
-      "time": 547.43,
-      "prompt": "Yere kareler çizilir. Küçük bir taş kullanılır. Tek ayakla ilerlenir. Bu oyunun adı ne?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Bu oyun seksek!"
+      "id": 202,
+      "time": 541.28,
+      "prompt": "Atıp tuttuğumuz, yerde zıplayan bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 2. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Top! Topu atıp tutuyoruz.",
+      "card_id": "ball",
+      "card_number": 2
     },
     {
-      "id": 82,
-      "time": 559.78,
-      "prompt": "Biri gözlerini kapatıp sayar. Arkadaşları saklanır. Sonra onları arar. Hangi oyun?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Saklambaç! Saklambaçta biri saklanır, biri arar."
+      "id": 204,
+      "time": 551.82,
+      "prompt": "Tekerlekleri var. Yerde sürdüğümüz bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 3. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak araba! Arabayı yerde sürüyoruz.",
+      "card_id": "car",
+      "card_number": 3
     },
     {
-      "id": 84,
-      "time": 574.38,
-      "prompt": "Ebenin gözleri bir bezle kapalı. Arkadaşlarını yakalamaya çalışıyor. Bu hangi oyun?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Körebe! Ebe, gözleri kapalıyken arkadaşlarını yakalamaya çalışır."
+      "id": 206,
+      "time": 562.27,
+      "prompt": "Kendi çevresinde dönen bu oyuncağın adı ne?",
+      "followup": "A4 sayfasındaki 4. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Topaç! Topacı çeviriyoruz.",
+      "card_id": "top",
+      "card_number": 4
     },
     {
-      "id": 86,
-      "time": 588.68,
-      "prompt": "İki takım, karşılıklı iki çizgi ve ortada bir mendil var. Bu oyunun adı ne?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Mendil kapmaca!"
+      "id": 208,
+      "time": 570.68,
+      "prompt": "Bu küçük cam toplara ne denir?",
+      "followup": "A4 sayfasındaki 5. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Misket! Küçük cam topları yuvarlıyoruz.",
+      "card_id": "marble",
+      "card_number": 5
+    },
+    {
+      "id": 210,
+      "time": 580.48,
+      "prompt": "Kumaştan yapılmış bu oyuncağın adı ne?",
+      "followup": "A4 sayfasındaki 6. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bez bebek! Bebeği kucağımızda sallıyoruz.",
+      "card_id": "doll",
+      "card_number": 6
+    },
+    {
+      "id": 212,
+      "time": 591.15,
+      "prompt": "İpini tutuyoruz. Rüzgârda uçan bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 7. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Uçurtma! Uçurtmayı rüzgârda uçuruyoruz.",
+      "card_id": "kite",
+      "card_number": 7
+    },
+    {
+      "id": 214,
+      "time": 601.08,
+      "prompt": "Rayların üzerinde ilerleyen bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 8. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak tren! Treni raylarda sürüyoruz.",
+      "card_id": "train",
+      "card_number": 8
     },
     {
       "id": 136,
-      "time": 598.45,
+      "time": 613.08,
       "prompt": "Parçalarını birleştirince bir resim oluşuyor. Bu hangi oyuncak?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Bu bir yapboz! Parçaları birleştirip resmi tamamlıyoruz."
+      "followup": "A4 sayfasındaki 9. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu bir yapboz! Parçaları birleştirip resmi tamamlıyoruz.",
+      "card_id": "puzzle",
+      "card_number": 9
+    },
+    {
+      "id": 216,
+      "time": 624.35,
+      "prompt": "Üst üste dizip kule yaptığımız parçaların adı ne?",
+      "followup": "A4 sayfasındaki 10. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bunlar bloklar. Blokları üst üste diziyoruz.",
+      "card_id": "blocks",
+      "card_number": 10
     },
     {
       "id": 138,
-      "time": 610.3,
+      "time": 635.71,
       "prompt": "Elimizle hareket ettirip hikâye anlattığımız oyuncağın adı ne?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Kukla! Kuklayla farklı sesler ve hareketler yapabiliriz."
+      "followup": "A4 sayfasındaki 11. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Kukla! Kuklayla farklı sesler ve hareketler yapabiliriz.",
+      "card_id": "puppet",
+      "card_number": 11
+    },
+    {
+      "id": 218,
+      "time": 647.37,
+      "prompt": "Kollarını ve başını hareket ettiren bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 12. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak robot! Robotu çalıştırıyoruz.",
+      "card_id": "robot",
+      "card_number": 12
+    },
+    {
+      "id": 220,
+      "time": 658.33,
+      "prompt": "İpine bağlı olarak aşağı inip yukarı çıkan oyuncak ne?",
+      "followup": "A4 sayfasındaki 13. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu oyuncak bir yoyo. İpiyle indirip kaldırıyoruz.",
+      "card_id": "yoyo",
+      "card_number": 13
+    },
+    {
+      "id": 222,
+      "time": 668.89,
+      "prompt": "Döndürüp yuvarladığımız bu büyük halkanın adı ne?",
+      "followup": "A4 sayfasındaki 14. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu bir çember. Çemberi döndürüp yuvarlıyoruz.",
+      "card_id": "hoop",
+      "card_number": 14
+    },
+    {
+      "id": 224,
+      "time": 679.97,
+      "prompt": "İki ucundan tutup çevirdiğimiz bu oyun aracı ne?",
+      "followup": "A4 sayfasındaki 15. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Atlama ipi! İpi çeviriyoruz.",
+      "card_id": "rope",
+      "card_number": 15
+    },
+    {
+      "id": 80,
+      "time": 693.22,
+      "prompt": "Yere kareler çizilir. Küçük bir taş kullanılır. Tek ayakla ilerlenir. Bu oyunun adı ne?",
+      "followup": "A4 sayfasındaki 16. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu oyun seksek!",
+      "card_id": "hop",
+      "card_number": 16
+    },
+    {
+      "id": 82,
+      "time": 705.7,
+      "prompt": "Biri gözlerini kapatıp sayar. Arkadaşları saklanır. Sonra onları arar. Hangi oyun?",
+      "followup": "A4 sayfasındaki 17. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Saklambaç! Saklambaçta biri saklanır, biri arar.",
+      "card_id": "hide",
+      "card_number": 17
+    },
+    {
+      "id": 84,
+      "time": 720.42,
+      "prompt": "Ebenin gözleri bir bezle kapalı. Arkadaşlarını yakalamaya çalışıyor. Bu hangi oyun?",
+      "followup": "A4 sayfasındaki 18. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Körebe! Ebe, gözleri kapalıyken arkadaşlarını yakalamaya çalışır.",
+      "card_id": "blind",
+      "card_number": 18
+    },
+    {
+      "id": 86,
+      "time": 734.85,
+      "prompt": "İki takım, karşılıklı iki çizgi ve ortada bir mendil var. Bu oyunun adı ne?",
+      "followup": "A4 sayfasındaki 19. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Mendil kapmaca!",
+      "card_id": "cloth",
+      "card_number": 19
     },
     {
       "id": 140,
-      "time": 623.88,
+      "time": 745.67,
       "prompt": "Bir çocuk ipi çeviriyor, ip ayaklarına gelince zıplıyor. Hangi oyun?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "İp atlama!"
+      "followup": "A4 sayfasındaki 20. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "İp atlama!",
+      "card_id": "jump_rope",
+      "card_number": 20
+    },
+    {
+      "id": 226,
+      "time": 755.45,
+      "prompt": "Bir taşı havaya atıp yerdeki taşları topluyoruz. Hangi oyun?",
+      "followup": "A4 sayfasındaki 21. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Beştaş! Taşı düşürmeden yakalıyoruz.",
+      "card_id": "five_stones",
+      "card_number": 21
+    },
+    {
+      "id": 228,
+      "time": 768.15,
+      "prompt": "Çocuklar oturuyor. Biri arkalarında dolaşıp mendil bırakıyor. Hangi oyun?",
+      "followup": "A4 sayfasındaki 22. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyunun adı, yağ satarım, bal satarım. Mendili bulan çocuk arkadaşını kovalar.",
+      "card_id": "cloth_circle",
+      "card_number": 22
     },
     {
       "id": 142,
-      "time": 633.75,
+      "time": 782.5,
       "prompt": "Topu alan çocuk istop diye seslenince herkes duruyor. Hangi oyun?",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "İstop! Topla oynanan bir oyun."
+      "followup": "A4 sayfasındaki 23. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "İstop! Topla oynanan bir oyun.",
+      "card_id": "istop",
+      "card_number": 23
     },
     {
-      "id": 88,
-      "time": 646.89,
-      "prompt": "Sen hangi oyuncağı seviyorsun? Bir özelliğini söyle. Sonra bir oyun seç ve arkadaşına anlat.",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Önce kimler oynar, sonra ne yaparlar? İstersen, benimle oynar mısın, diye de sorabilirsin."
+      "id": 230,
+      "time": 793.66,
+      "prompt": "Ev sahibiyle misafir oluyor, çay ikram ediyoruz. Hangi oyun?",
+      "followup": "A4 sayfasındaki 24. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu oyunun adı evcilik. Evcilikte misafir oluyoruz.",
+      "card_id": "pretend",
+      "card_number": 24
     },
     {
-      "id": 89,
-      "time": 659.74,
-      "prompt": "Önce kimler oynar, sonra ne yaparlar? İstersen, benimle oynar mısın, diye de sorabilirsin.",
-      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
-      "expected": "Ela, Mavi ve Pofuduk, oyun sandığının sırrını birlikte buldu. Bu serüvenden geriye yeni sözcükler, yeni oyunlar ve anlatacak güzel anılar kaldı."
+      "id": 232,
+      "time": 806.03,
+      "prompt": "Arkadaşlarımızla el ele tutuşup dönüyoruz. Hangi oyun?",
+      "followup": "A4 sayfasındaki 25. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Kutu kutu pense! Arkadaşlarımızla el ele dönüyoruz.",
+      "card_id": "circle_game",
+      "card_number": 25
     }
   ],
   "practiceStart": 528.4166666666666,
