@@ -1202,207 +1202,265 @@
       "id": 89,
       "time": 349.26,
       "prompt": "Ela çiçeklerin yanında ne yapıyordu?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Resim yapıyordu."
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Resim yapıyordu.",
+      "card_number": 1,
+      "extra": false
     },
     {
       "id": 91,
       "time": 356.4,
       "prompt": "Tempo bankta ne yapıyordu?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Kitap okuyordu."
-    },
-    {
-      "id": 93,
-      "time": 363.68,
-      "prompt": "Mavi ne yapmayı seviyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Şarkı söylemeyi seviyor."
-    },
-    {
-      "id": 95,
-      "time": 373.27,
-      "prompt": "Ela turuncu topu potaya attı. Bu sporun adı ne?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Basketbol içindi."
-    },
-    {
-      "id": 97,
-      "time": 381.32,
-      "prompt": "Tempo hangi müzik aletini çalıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Flüt çalıyor."
-    },
-    {
-      "id": 99,
-      "time": 389.81,
-      "prompt": "Hangi müzik aletinin siyah ve beyaz tuşları var?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Piyanonun siyah ve beyaz tuşları var."
-    },
-    {
-      "id": 101,
-      "time": 398.45,
-      "prompt": "Keman neyle çalınıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Keman, yayla çalınıyor."
-    },
-    {
-      "id": 103,
-      "time": 407.58,
-      "prompt": "Sen hangi müzik aletini çalmak istersin?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Ben bağlama çalmak istiyorum. Sen hangi müzik aletini çalmak istersin?"
-    },
-    {
-      "id": 105,
-      "time": 419.5,
-      "prompt": "Ela bisiklete binmeden önce ne taktı?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Kask taktı."
-    },
-    {
-      "id": 107,
-      "time": 428.2,
-      "prompt": "Tempo koşmayı seviyor. Sen ne yapmayı seviyorsun?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Ben kitap okumayı seviyorum. Peki ya sen?"
-    },
-    {
-      "id": 109,
-      "time": 437.28,
-      "prompt": "Ela neyi öğrenmek istiyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Yüzmeyi öğrenmek istiyor."
-    },
-    {
-      "id": 111,
-      "time": 446.62,
-      "prompt": "Ela kelebeğin fotoğrafını hangi araçla çekti?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Fotoğraf makinesiyle."
-    },
-    {
-      "id": 117,
-      "time": 455.69,
-      "prompt": "Bu fotoğraftaki iki sporcu hangi sporu yapıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Güreş yapıyorlar. Bu sporculara güreşçi denir."
-    },
-    {
-      "id": 119,
-      "time": 465.89,
-      "prompt": "Ok ve hedef hangi sporda kullanılıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Okçulukta kullanılıyor."
-    },
-    {
-      "id": 121,
-      "time": 475.87,
-      "prompt": "Bu topu ayakla kaleye gönderiyoruz. Hangi sporu oynuyoruz?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Futbol oynuyoruz."
-    },
-    {
-      "id": 123,
-      "time": 485.43,
-      "prompt": "Bu çocuklar raketle topa vuruyor. Hangi sporu oynuyorlar?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Tenis oynuyorlar."
-    },
-    {
-      "id": 125,
-      "time": 494.31,
-      "prompt": "Küçük top ve raketlerle masada hangi spor oynanıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Masa tenisi oynanıyor."
-    },
-    {
-      "id": 127,
-      "time": 504.59,
-      "prompt": "Çocuklar topa elleriyle vurup fileden geçiriyor. Hangi spor bu?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Bu sporun adı voleybol."
-    },
-    {
-      "id": 129,
-      "time": 513.39,
-      "prompt": "Resimdeki çocuk hangi müzik aletini çalıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Gitar çalıyor."
-    },
-    {
-      "id": 131,
-      "time": 521.4,
-      "prompt": "Bu uzun saplı müzik aletinin adı ne?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Bu bir bağlama."
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Kitap okuyordu.",
+      "card_number": 2,
+      "extra": false
     },
     {
       "id": 133,
-      "time": 528.53,
+      "time": 363.53,
       "prompt": "Tempo şimdi ne yapıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Müzik dinliyor."
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Müzik dinliyor.",
+      "card_number": 3,
+      "extra": false
+    },
+    {
+      "id": 93,
+      "time": 370.85,
+      "prompt": "Mavi ne yapmayı seviyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Şarkı söylemeyi seviyor.",
+      "card_number": 4,
+      "extra": false
     },
     {
       "id": 135,
-      "time": 538.21,
+      "time": 381.25,
       "prompt": "Ela ile Tempo müziğe uyarak hareket ediyor. Ne yapıyorlar?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Dans ediyorlar."
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Dans ediyorlar.",
+      "card_number": 5,
+      "extra": false
+    },
+    {
+      "id": 111,
+      "time": 389.91,
+      "prompt": "Ela kelebeğin fotoğrafını hangi araçla çekti?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Fotoğraf makinesiyle.",
+      "card_number": 6,
+      "extra": false
     },
     {
       "id": 137,
-      "time": 548.06,
+      "time": 399.94,
       "prompt": "Ela ile Tempo koşmadan, yan yana yürüyor. Ne yapıyorlar?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Yürüyüş yapıyorlar."
-    },
-    {
-      "id": 139,
-      "time": 556.72,
-      "prompt": "Büyük perdede film izlemek için nereye gideriz?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Sinemaya gideriz."
-    },
-    {
-      "id": 141,
-      "time": 565.49,
-      "prompt": "Oyuncuları sahnede izlemek için nereye gideriz?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Tiyatroya gideriz."
-    },
-    {
-      "id": 143,
-      "time": 573.94,
-      "prompt": "Ela iki tekerlekli bu araçla ne yapıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Bisiklete biniyor."
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Yürüyüş yapıyorlar.",
+      "card_number": 7,
+      "extra": false
     },
     {
       "id": 145,
-      "time": 582.83,
+      "time": 408.87,
       "prompt": "Tempo hızlı adımlarla ilerliyor. Ne yapıyor?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Tempo koşuyor."
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Tempo koşuyor.",
+      "card_number": 8,
+      "extra": false
+    },
+    {
+      "id": 143,
+      "time": 417.11,
+      "prompt": "Ela iki tekerlekli bu araçla ne yapıyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Bisiklete biniyor.",
+      "card_number": 9,
+      "extra": false
+    },
+    {
+      "id": 109,
+      "time": 424.86,
+      "prompt": "Ela neyi öğrenmek istiyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Yüzmeyi öğrenmek istiyor.",
+      "card_number": 10,
+      "extra": false
+    },
+    {
+      "id": 121,
+      "time": 435.29,
+      "prompt": "Bu topu ayakla kaleye gönderiyoruz. Hangi sporu oynuyoruz?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Futbol oynuyoruz.",
+      "card_number": 11,
+      "extra": false
+    },
+    {
+      "id": 95,
+      "time": 444.31,
+      "prompt": "Ela turuncu topu potaya attı. Bu sporun adı ne?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Basketbol içindi.",
+      "card_number": 12,
+      "extra": false
+    },
+    {
+      "id": 129,
+      "time": 452.85,
+      "prompt": "Resimdeki çocuk hangi müzik aletini çalıyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Gitar çalıyor.",
+      "card_number": 13,
+      "extra": false
+    },
+    {
+      "id": 99,
+      "time": 461.48,
+      "prompt": "Hangi müzik aletinin siyah ve beyaz tuşları var?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Piyanonun siyah ve beyaz tuşları var.",
+      "card_number": 14,
+      "extra": false
+    },
+    {
+      "id": 101,
+      "time": 470.12,
+      "prompt": "Keman neyle çalınıyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Keman, yayla çalınıyor.",
+      "card_number": 15,
+      "extra": false
+    },
+    {
+      "id": 131,
+      "time": 478.86,
+      "prompt": "Bu uzun saplı müzik aletinin adı ne?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Bu bir bağlama.",
+      "card_number": 16,
+      "extra": false
+    },
+    {
+      "id": 97,
+      "time": 486.65,
+      "prompt": "Tempo hangi müzik aletini çalıyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Flüt çalıyor.",
+      "card_number": 17,
+      "extra": false
+    },
+    {
+      "id": 139,
+      "time": 494.97,
+      "prompt": "Büyük perdede film izlemek için nereye gideriz?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Sinemaya gideriz.",
+      "card_number": 18,
+      "extra": false
+    },
+    {
+      "id": 141,
+      "time": 503.74,
+      "prompt": "Oyuncuları sahnede izlemek için nereye gideriz?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Tiyatroya gideriz.",
+      "card_number": 19,
+      "extra": false
+    },
+    {
+      "id": 127,
+      "time": 513.72,
+      "prompt": "Çocuklar topa elleriyle vurup fileden geçiriyor. Hangi spor bu?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Bu sporun adı voleybol.",
+      "card_number": 20,
+      "extra": false
+    },
+    {
+      "id": 123,
+      "time": 523.6,
+      "prompt": "Bu çocuklar raketle topa vuruyor. Hangi sporu oynuyorlar?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Tenis oynuyorlar.",
+      "card_number": 21,
+      "extra": false
+    },
+    {
+      "id": 125,
+      "time": 532.48,
+      "prompt": "Küçük top ve raketlerle masada hangi spor oynanıyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Masa tenisi oynanıyor.",
+      "card_number": 22,
+      "extra": false
+    },
+    {
+      "id": 117,
+      "time": 541.69,
+      "prompt": "Bu fotoğraftaki iki sporcu hangi sporu yapıyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Güreş yapıyorlar. Bu sporculara güreşçi denir.",
+      "card_number": 23,
+      "extra": false
+    },
+    {
+      "id": 119,
+      "time": 551.89,
+      "prompt": "Ok ve hedef hangi sporda kullanılıyor?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Okçulukta kullanılıyor.",
+      "card_number": 24,
+      "extra": false
+    },
+    {
+      "id": 103,
+      "time": 560.75,
+      "prompt": "Sen hangi müzik aletini çalmak istersin?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Ben bağlama çalmak istiyorum. Sen hangi müzik aletini çalmak istersin?",
+      "card_number": null,
+      "extra": true
+    },
+    {
+      "id": 105,
+      "time": 572.67,
+      "prompt": "Ela bisiklete binmeden önce ne taktı?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Kask taktı.",
+      "card_number": null,
+      "extra": true
+    },
+    {
+      "id": 107,
+      "time": 581.37,
+      "prompt": "Tempo koşmayı seviyor. Sen ne yapmayı seviyorsun?",
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Ben kitap okumayı seviyorum. Peki ya sen?",
+      "card_number": null,
+      "extra": true
     },
     {
       "id": 113,
       "time": 591.95,
       "prompt": "Bir arkadaşını sevdiğin etkinliğe nasıl davet edersin?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Benimle bisiklete binmek ister misin?"
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Benimle bisiklete binmek ister misin?",
+      "card_number": null,
+      "extra": true
     },
     {
       "id": 115,
       "time": 601.82,
       "prompt": "Birden fazla hobimiz olabilir mi? Seninkiler neler?",
-      "followup": "Önce düşün, eşinle konuş, sonra örnek cevabı izle.",
-      "expected": "Evet! Ben şarkı söylemeyi ve müzik dinlemeyi seviyorum."
+      "followup": "Önce kendi cevabını söyle; sonra gerekirse örnek cevabı aç.",
+      "expected": "Evet! Ben şarkı söylemeyi ve müzik dinlemeyi seviyorum.",
+      "card_number": null,
+      "extra": true
     }
   ],
-  "practiceStart": 346.8100000000001,
+  "practiceStart": 346.7916666666667,
   "puzzle": {
     "grid": [
       [

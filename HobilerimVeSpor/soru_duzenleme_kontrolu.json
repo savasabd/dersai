@@ -1,0 +1,12 @@
+{
+  "questions": 29,
+  "wording_unchanged": true,
+  "A4_order_matches_first_24": true,
+  "extra_questions_retained": 5,
+  "answer_labels_hidden_until_answer": true,
+  "countdown_separate": true,
+  "duration_seconds": 611.0833333333335,
+  "pronunciation_fix": "Only the long vowel in Kitabımı shortened by 90ms, pitch and clip duration retained.",
+  "caption_boundaries_clean": true,
+  "audio_bitstream_unchanged_in_caption_pass": true
+}
