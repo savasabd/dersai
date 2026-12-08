@@ -1,0 +1,132 @@
+{
+  "toys": 15,
+  "games": 10,
+  "pages": 1,
+  "items": [
+    {
+      "id": "bear",
+      "tr": "Oyuncak ayı",
+      "image": "images/bear.png"
+    },
+    {
+      "id": "ball",
+      "tr": "Top",
+      "image": "images/ball.png"
+    },
+    {
+      "id": "car",
+      "tr": "Oyuncak araba",
+      "image": "images/car.png"
+    },
+    {
+      "id": "top",
+      "tr": "Topaç",
+      "image": "images/top.png"
+    },
+    {
+      "id": "marble",
+      "tr": "Misket",
+      "image": "images/marble.png"
+    },
+    {
+      "id": "doll",
+      "tr": "Bez bebek",
+      "image": "images/doll.png"
+    },
+    {
+      "id": "kite",
+      "tr": "Uçurtma",
+      "image": "images/kite.png"
+    },
+    {
+      "id": "train",
+      "tr": "Oyuncak tren",
+      "image": "images/train.png"
+    },
+    {
+      "id": "puzzle",
+      "tr": "Yapboz",
+      "image": "images/puzzle.png"
+    },
+    {
+      "id": "blocks",
+      "tr": "Bloklar",
+      "image": "images/blocks.png"
+    },
+    {
+      "id": "puppet",
+      "tr": "Kukla",
+      "image": "images/puppet.png"
+    },
+    {
+      "id": "robot",
+      "tr": "Oyuncak robot",
+      "image": "images/robot.png"
+    },
+    {
+      "id": "yoyo",
+      "tr": "Yo-yo",
+      "image": "images/yoyo.png"
+    },
+    {
+      "id": "hoop",
+      "tr": "Çember",
+      "image": "images/hoop.png"
+    },
+    {
+      "id": "rope",
+      "tr": "Atlama ipi",
+      "image": "images/rope.png"
+    },
+    {
+      "id": "hop",
+      "tr": "Seksek",
+      "image": "images/hop.png"
+    },
+    {
+      "id": "hide",
+      "tr": "Saklambaç",
+      "image": "images/hide.png"
+    },
+    {
+      "id": "blind",
+      "tr": "Körebe",
+      "image": "images/blind.png"
+    },
+    {
+      "id": "cloth",
+      "tr": "Mendil kapmaca",
+      "image": "images/cloth.png"
+    },
+    {
+      "id": "jump_rope",
+      "tr": "İp atlama",
+      "image": "images/jump_rope.png"
+    },
+    {
+      "id": "five_stones",
+      "tr": "Beştaş",
+      "image": "images/five_stones.png"
+    },
+    {
+      "id": "cloth_circle",
+      "tr": "Yağ satarım, bal satarım",
+      "image": "images/cloth_circle.png"
+    },
+    {
+      "id": "istop",
+      "tr": "İstop",
+      "image": "images/istop.png"
+    },
+    {
+      "id": "pretend",
+      "tr": "Evcilik",
+      "image": "images/pretend.png"
+    },
+    {
+      "id": "circle_game",
+      "tr": "Kutu kutu pense",
+      "image": "images/circle_game.png"
+    }
+  ]
+}
