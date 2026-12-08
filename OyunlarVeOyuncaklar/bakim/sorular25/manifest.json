@@ -1,0 +1,429 @@
+{
+  "prefix_frames": 12682,
+  "source_sha256": "32444a8b5f2b6dcd245d411be8fd436ba5471773f9afad5ff601c0dfaf3a22a2",
+  "clips": [
+    {
+      "file": "part_00.webm",
+      "card": "bear",
+      "start": 528.4166666666666,
+      "duration": 10.0,
+      "bytes": 156997
+    },
+    {
+      "file": "part_01.webm",
+      "card": "ball",
+      "start": 538.4166666666666,
+      "duration": 9.333333333333334,
+      "bytes": 150174
+    },
+    {
+      "file": "part_02.webm",
+      "card": "car",
+      "start": 547.75,
+      "duration": 11.583333333333334,
+      "bytes": 232568
+    },
+    {
+      "file": "part_03.webm",
+      "card": "top",
+      "start": 559.3333333333334,
+      "duration": 9.416666666666666,
+      "bytes": 147464
+    },
+    {
+      "file": "part_04.webm",
+      "card": "marble",
+      "start": 568.75,
+      "duration": 9.5,
+      "bytes": 157423
+    },
+    {
+      "file": "part_05.webm",
+      "card": "doll",
+      "start": 578.25,
+      "duration": 9.75,
+      "bytes": 151657
+    },
+    {
+      "file": "part_06.webm",
+      "card": "kite",
+      "start": 588.0,
+      "duration": 10.416666666666666,
+      "bytes": 154829
+    },
+    {
+      "file": "part_07.webm",
+      "card": "train",
+      "start": 598.4166666666666,
+      "duration": 10.5,
+      "bytes": 156627
+    },
+    {
+      "file": "part_08.webm",
+      "card": "puzzle",
+      "start": 608.9166666666666,
+      "duration": 12.25,
+      "bytes": 236659
+    },
+    {
+      "file": "part_09.webm",
+      "card": "blocks",
+      "start": 621.1666666666666,
+      "duration": 10.666666666666666,
+      "bytes": 162984
+    },
+    {
+      "file": "part_10.webm",
+      "card": "puppet",
+      "start": 631.8333333333333,
+      "duration": 12.416666666666666,
+      "bytes": 248950
+    },
+    {
+      "file": "part_11.webm",
+      "card": "robot",
+      "start": 644.2499999999999,
+      "duration": 10.583333333333334,
+      "bytes": 159087
+    },
+    {
+      "file": "part_12.webm",
+      "card": "yoyo",
+      "start": 654.8333333333333,
+      "duration": 11.166666666666666,
+      "bytes": 228814
+    },
+    {
+      "file": "part_13.webm",
+      "card": "hoop",
+      "start": 665.9999999999999,
+      "duration": 10.583333333333334,
+      "bytes": 163491
+    },
+    {
+      "file": "part_14.webm",
+      "card": "rope",
+      "start": 676.5833333333333,
+      "duration": 10.25,
+      "bytes": 159413
+    },
+    {
+      "file": "part_15.webm",
+      "card": "hop",
+      "start": 686.8333333333333,
+      "duration": 12.166666666666666,
+      "bytes": 228664
+    },
+    {
+      "file": "part_16.webm",
+      "card": "hide",
+      "start": 698.9999999999999,
+      "duration": 15.5,
+      "bytes": 273726
+    },
+    {
+      "file": "part_17.webm",
+      "card": "blind",
+      "start": 714.4999999999999,
+      "duration": 14.833333333333334,
+      "bytes": 279081
+    },
+    {
+      "file": "part_18.webm",
+      "card": "cloth",
+      "start": 729.3333333333333,
+      "duration": 11.25,
+      "bytes": 232465
+    },
+    {
+      "file": "part_19.webm",
+      "card": "jump_rope",
+      "start": 740.5833333333333,
+      "duration": 10.5,
+      "bytes": 162387
+    },
+    {
+      "file": "part_20.webm",
+      "card": "five_stones",
+      "start": 751.0833333333333,
+      "duration": 11.75,
+      "bytes": 234615
+    },
+    {
+      "file": "part_21.webm",
+      "card": "cloth_circle",
+      "start": 762.8333333333333,
+      "duration": 15.083333333333334,
+      "bytes": 294515
+    },
+    {
+      "file": "part_22.webm",
+      "card": "istop",
+      "start": 777.9166666666666,
+      "duration": 11.166666666666666,
+      "bytes": 228305
+    },
+    {
+      "file": "part_23.webm",
+      "card": "pretend",
+      "start": 789.0833333333333,
+      "duration": 13.166666666666666,
+      "bytes": 246237
+    },
+    {
+      "file": "part_24.webm",
+      "card": "circle_game",
+      "start": 802.2499999999999,
+      "duration": 11.416666666666666,
+      "bytes": 238307
+    },
+    {
+      "file": "part_25.webm",
+      "card": null,
+      "start": 813.6666666666665,
+      "duration": 21.416666666666668,
+      "bytes": 403008
+    },
+    {
+      "file": "part_26.webm",
+      "card": null,
+      "start": 835.0833333333331,
+      "duration": 10.916666666666666,
+      "bytes": 232944
+    }
+  ],
+  "stops": [
+    {
+      "id": 200,
+      "time": 531.3,
+      "prompt": "Pofuduk gibi yumuşak olan bu oyuncağın adı ne?",
+      "followup": "A4 sayfasındaki 1. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak ayı! Oyuncak ayıya sarılabiliriz.",
+      "card_id": "bear",
+      "card_number": 1
+    },
+    {
+      "id": 202,
+      "time": 541.28,
+      "prompt": "Atıp tuttuğumuz, yerde zıplayan bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 2. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Top! Topu atıp tutuyoruz.",
+      "card_id": "ball",
+      "card_number": 2
+    },
+    {
+      "id": 204,
+      "time": 551.82,
+      "prompt": "Tekerlekleri var. Yerde sürdüğümüz bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 3. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak araba! Arabayı yerde sürüyoruz.",
+      "card_id": "car",
+      "card_number": 3
+    },
+    {
+      "id": 206,
+      "time": 562.27,
+      "prompt": "Kendi çevresinde dönen bu oyuncağın adı ne?",
+      "followup": "A4 sayfasındaki 4. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Topaç! Topacı çeviriyoruz.",
+      "card_id": "top",
+      "card_number": 4
+    },
+    {
+      "id": 208,
+      "time": 570.68,
+      "prompt": "Bu küçük cam toplara ne denir?",
+      "followup": "A4 sayfasındaki 5. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Misket! Küçük cam topları yuvarlıyoruz.",
+      "card_id": "marble",
+      "card_number": 5
+    },
+    {
+      "id": 210,
+      "time": 580.48,
+      "prompt": "Kumaştan yapılmış bu oyuncağın adı ne?",
+      "followup": "A4 sayfasındaki 6. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bez bebek! Bebeği kucağımızda sallıyoruz.",
+      "card_id": "doll",
+      "card_number": 6
+    },
+    {
+      "id": 212,
+      "time": 591.15,
+      "prompt": "İpini tutuyoruz. Rüzgârda uçan bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 7. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Uçurtma! Uçurtmayı rüzgârda uçuruyoruz.",
+      "card_id": "kite",
+      "card_number": 7
+    },
+    {
+      "id": 214,
+      "time": 601.08,
+      "prompt": "Rayların üzerinde ilerleyen bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 8. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak tren! Treni raylarda sürüyoruz.",
+      "card_id": "train",
+      "card_number": 8
+    },
+    {
+      "id": 136,
+      "time": 613.08,
+      "prompt": "Parçalarını birleştirince bir resim oluşuyor. Bu hangi oyuncak?",
+      "followup": "A4 sayfasındaki 9. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu bir yapboz! Parçaları birleştirip resmi tamamlıyoruz.",
+      "card_id": "puzzle",
+      "card_number": 9
+    },
+    {
+      "id": 216,
+      "time": 624.35,
+      "prompt": "Üst üste dizip kule yaptığımız parçaların adı ne?",
+      "followup": "A4 sayfasındaki 10. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bunlar bloklar. Blokları üst üste diziyoruz.",
+      "card_id": "blocks",
+      "card_number": 10
+    },
+    {
+      "id": 138,
+      "time": 635.71,
+      "prompt": "Elimizle hareket ettirip hikâye anlattığımız oyuncağın adı ne?",
+      "followup": "A4 sayfasındaki 11. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Kukla! Kuklayla farklı sesler ve hareketler yapabiliriz.",
+      "card_id": "puppet",
+      "card_number": 11
+    },
+    {
+      "id": 218,
+      "time": 647.37,
+      "prompt": "Kollarını ve başını hareket ettiren bu oyuncak ne?",
+      "followup": "A4 sayfasındaki 12. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyuncak robot! Robotu çalıştırıyoruz.",
+      "card_id": "robot",
+      "card_number": 12
+    },
+    {
+      "id": 220,
+      "time": 658.33,
+      "prompt": "İpine bağlı olarak aşağı inip yukarı çıkan oyuncak ne?",
+      "followup": "A4 sayfasındaki 13. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu oyuncak bir yoyo. İpiyle indirip kaldırıyoruz.",
+      "card_id": "yoyo",
+      "card_number": 13
+    },
+    {
+      "id": 222,
+      "time": 668.89,
+      "prompt": "Döndürüp yuvarladığımız bu büyük halkanın adı ne?",
+      "followup": "A4 sayfasındaki 14. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu bir çember. Çemberi döndürüp yuvarlıyoruz.",
+      "card_id": "hoop",
+      "card_number": 14
+    },
+    {
+      "id": 224,
+      "time": 679.97,
+      "prompt": "İki ucundan tutup çevirdiğimiz bu oyun aracı ne?",
+      "followup": "A4 sayfasındaki 15. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Atlama ipi! İpi çeviriyoruz.",
+      "card_id": "rope",
+      "card_number": 15
+    },
+    {
+      "id": 80,
+      "time": 693.22,
+      "prompt": "Yere kareler çizilir. Küçük bir taş kullanılır. Tek ayakla ilerlenir. Bu oyunun adı ne?",
+      "followup": "A4 sayfasındaki 16. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu oyun seksek!",
+      "card_id": "hop",
+      "card_number": 16
+    },
+    {
+      "id": 82,
+      "time": 705.7,
+      "prompt": "Biri gözlerini kapatıp sayar. Arkadaşları saklanır. Sonra onları arar. Hangi oyun?",
+      "followup": "A4 sayfasındaki 17. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Saklambaç! Saklambaçta biri saklanır, biri arar.",
+      "card_id": "hide",
+      "card_number": 17
+    },
+    {
+      "id": 84,
+      "time": 720.42,
+      "prompt": "Ebenin gözleri bir bezle kapalı. Arkadaşlarını yakalamaya çalışıyor. Bu hangi oyun?",
+      "followup": "A4 sayfasındaki 18. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Körebe! Ebe, gözleri kapalıyken arkadaşlarını yakalamaya çalışır.",
+      "card_id": "blind",
+      "card_number": 18
+    },
+    {
+      "id": 86,
+      "time": 734.85,
+      "prompt": "İki takım, karşılıklı iki çizgi ve ortada bir mendil var. Bu oyunun adı ne?",
+      "followup": "A4 sayfasındaki 19. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Mendil kapmaca!",
+      "card_id": "cloth",
+      "card_number": 19
+    },
+    {
+      "id": 140,
+      "time": 745.67,
+      "prompt": "Bir çocuk ipi çeviriyor, ip ayaklarına gelince zıplıyor. Hangi oyun?",
+      "followup": "A4 sayfasındaki 20. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "İp atlama!",
+      "card_id": "jump_rope",
+      "card_number": 20
+    },
+    {
+      "id": 226,
+      "time": 755.45,
+      "prompt": "Bir taşı havaya atıp yerdeki taşları topluyoruz. Hangi oyun?",
+      "followup": "A4 sayfasındaki 21. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Beştaş! Taşı düşürmeden yakalıyoruz.",
+      "card_id": "five_stones",
+      "card_number": 21
+    },
+    {
+      "id": 228,
+      "time": 768.15,
+      "prompt": "Çocuklar oturuyor. Biri arkalarında dolaşıp mendil bırakıyor. Hangi oyun?",
+      "followup": "A4 sayfasındaki 22. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Oyunun adı, yağ satarım, bal satarım. Mendili bulan çocuk arkadaşını kovalar.",
+      "card_id": "cloth_circle",
+      "card_number": 22
+    },
+    {
+      "id": 142,
+      "time": 782.5,
+      "prompt": "Topu alan çocuk istop diye seslenince herkes duruyor. Hangi oyun?",
+      "followup": "A4 sayfasındaki 23. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "İstop! Topla oynanan bir oyun.",
+      "card_id": "istop",
+      "card_number": 23
+    },
+    {
+      "id": 230,
+      "time": 793.66,
+      "prompt": "Ev sahibiyle misafir oluyor, çay ikram ediyoruz. Hangi oyun?",
+      "followup": "A4 sayfasındaki 24. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Bu oyunun adı evcilik. Evcilikte misafir oluyoruz.",
+      "card_id": "pretend",
+      "card_number": 24
+    },
+    {
+      "id": 232,
+      "time": 806.03,
+      "prompt": "Arkadaşlarımızla el ele tutuşup dönüyoruz. Hangi oyun?",
+      "followup": "A4 sayfasındaki 25. görsele cevabını yaz; sonra örnek cevapla karşılaştır.",
+      "expected": "Kutu kutu pense! Arkadaşlarımızla el ele dönüyoruz.",
+      "card_id": "circle_game",
+      "card_number": 25
+    }
+  ],
+  "practiceStart": 528.4166666666666,
+  "asr_summary": {
+    "new_recordings_checked": 34,
+    "targeted_revisions_checked": 7,
+    "revision_transcript_exact": true,
+    "method": "Local Whisper large-v3-turbo transcription and word-aligned review; not a claim of human listening."
+  }
+}
