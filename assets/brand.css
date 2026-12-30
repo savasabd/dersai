@@ -10,3 +10,23 @@ h1.brand{display:grid;grid-template-columns:18% 66% 16%;max-width:none;align-ite
 @keyframes beat{0%{background-position:0 center}25%,75%{background-position:50% center}50%{background-position:100% center}}
 @media(max-width:600px){main{padding:16px 12px}.brand{border-radius:16px}}
 .nest.flying{z-index:20;pointer-events:none}.nest.flying:after{width:100%;height:auto;aspect-ratio:1;top:50%;transform:translateY(-50%)}
+body{background:#f6f9ff;color:#142e50;font:17px/1.5 "Segoe UI",system-ui,sans-serif}
+main{padding:24px 24px 50px}
+.menu,.heading{display:flex;align-items:center;justify-content:space-between;gap:3vw}
+.menu{background:white;padding:0 max(5%,(100% - 1032px)/2);height:82px;font-weight:650;position:relative;z-index:30}
+.menu img{width:178px;display:block}.menu a,.menu summary{color:inherit;text-decoration:none;cursor:pointer}.menu>a:first-child{margin-right:auto}.menu>a:nth-child(2){color:#185dde;border-bottom:3px solid;padding:25px 0}.menu details{position:relative}.menu details+details summary{background:#e8f4ff;padding:10px 20px;border-radius:32px}.menu details div{position:absolute;top:calc(100% + 10px);right:0;width:255px;padding:14px;background:white;border-radius:16px;box-shadow:0 10px 35px #1235}.menu details a{display:block;padding:9px}.menu a:hover,.menu summary:hover{color:#185dde}
+.banner{position:relative;background:linear-gradient(120deg,#65baff,#6ae2dd);margin:0;text-align:center}
+.banner svg{position:absolute;bottom:-1px;left:0;width:100%;height:min(3.5vw,42px);pointer-events:none}
+.brand{position:relative;max-width:1200px;margin:auto;height:clamp(275px,32vw,385px);padding-top:min(5vw,62px)}
+.brand .ela{position:absolute;bottom:6%;left:7%;height:90%}.brand h1{width:43%;margin:0 auto}.brand h1 img{mix-blend-mode:multiply}.brand p{margin:10px auto 21px;color:#143754;font-weight:650;font-size:clamp(16px,1.8vw,21px)}
+.brand a{display:inline-block;position:relative;z-index:2;background:#173975;color:white;font-weight:700;padding:14px 26px;border-radius:32px;text-decoration:none}
+.brand .nest{position:absolute;right:7%;bottom:13%;width:20%;margin:0}.nest.flying{pointer-events:none}
+.brand:after{content:"✦";position:absolute;right:24%;top:10%;color:#fffcc1;font-size:40px}
+.heading{margin:0 0 22px}.heading h2{margin:0;font-size:32px}.heading button{border:0;background:none;color:#375377;font:600 16px inherit;font-family:inherit;font-size:16px;cursor:pointer}
+.lessons:not(.all) article:not(.lesson-ready){display:none}
+.lessons article{background:white;border:1px solid #e1e9f4;border-radius:24px;box-shadow:0 5px 18px #13365a10;padding:18px 20px;overflow:hidden}
+.lessons .cover{display:block;width:calc(100% + 40px);margin:-18px -20px 14px;aspect-ratio:2;object-fit:cover}
+.lessons h2{margin:4px 0;font-size:22px}.lessons p{margin:0 0 14px;color:#526580;font-size:15px}.lesson-ready .number,.lesson-ready .status.ready{background:none;color:#1459c8;padding:0;font-weight:700}.model-notes{background:white;border-color:#e1e9f4}
+@media(max-width:850px){.menu{font-size:14px;gap:12px;padding:0 3%}.menu img{width:130px}.brand .ela{left:2%;height:auto;width:24%}.brand .nest{right:3%}}
+@media(max-width:650px){.menu{height:auto;flex-wrap:wrap;justify-content:center;gap:10px;padding:8px 4px 12px;font-size:clamp(11px,3vw,15px)}.menu>a:first-child{width:100%}.menu img{margin:auto}.menu>a:nth-child(2),.menu details+details summary{padding:4px}.menu details{position:static}.menu details div{top:100%;left:5%;width:90%;font-size:16px}.brand{height:auto;padding:7vw 0 9vw}.brand h1{width:52%}.brand .ela{top:2vw;left:1%;width:23%}.brand .nest{right:1%;width:23%;top:9vw;bottom:auto}.brand:after{font-size:16px;top:2%}.brand p{margin:12vw auto 12px}.brand a{font-size:15px;padding:10px 18px}main{padding:20px 14px}.heading h2{font-size:21px}.heading button{font-size:13px;padding:0}}
+@media(min-width:851px){.brand .ela{width:auto}}
