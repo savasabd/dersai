@@ -1,0 +1,12 @@
+main{padding-top:28px}
+header{text-align:center}
+header p{margin:10px auto}
+h1.brand{display:grid;grid-template-columns:18% 66% 16%;max-width:none;align-items:center;margin:0 auto 20px;background:#fffaf0;border-radius:26px;padding:1% 2%;box-shadow:0 5px 16px #6748200c}
+.brand img{width:100%;display:block}
+.nest{position:relative;align-self:end;margin-bottom:8%}
+.nest:after{content:"";position:absolute;inset:auto 0 0;height:100%;aspect-ratio:1;background:url(kanat.webp) 0 center/300% auto no-repeat;opacity:0;pointer-events:none}
+.nest.flying img{visibility:hidden}
+.nest.flying:after{opacity:1;animation:beat .32s steps(1) infinite}
+@keyframes beat{0%{background-position:0 center}25%,75%{background-position:50% center}50%{background-position:100% center}}
+@media(max-width:600px){main{padding:16px 12px}.brand{border-radius:16px}}
+.nest.flying{z-index:20;pointer-events:none}.nest.flying:after{width:100%;height:auto;aspect-ratio:1;top:50%;transform:translateY(-50%)}
