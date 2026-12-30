@@ -36,3 +36,27 @@ body #grid button{background:white}body #grid button.found,.word.found{backgroun
 }
 @media print{.skybar,.sky-ela,.sky-mavi{display:none}}
 @media screen{body .steps button[aria-current=step] small{color:white;opacity:1}.classroom .layout>*{min-width:0}.classroom .steps{max-width:100%;overflow-x:auto}.classroom .layout img,.classroom .layout video{max-width:100%}.classroom .panel{min-width:0}.classroom .layout{box-sizing:border-box}@media(max-width:850px){.classroom .layout{grid-template-columns:minmax(0,1fr)}.classroom .steps{display:flex;gap:10px;padding-bottom:5px}.classroom .steps button{flex:0 0 165px}}}
+@media screen{
+html:root{--ink:#142e50;--muted:#48617c;--paper:#fff;--line:#d4e5f4;--wash:#f6f9ff;--gold:#1760b8}
+body :is(article,.sidebar,.activity-sidebar details,.extra-card,.plan-card,.material,.group-card,.resource,details,table,fieldset,.worksheet,.activity-content){background:#fff;border-color:var(--edge);color:var(--ink);min-width:0}
+body :is(article,.sidebar,.activity-sidebar details,.extra-card,.group-card,.resource){border-radius:18px;box-shadow:0 5px 16px #1739750a}
+body :is(.intro,.task,.note,.tip,.callout,.instructions,.notice,.info,.activity-sidebar a,th,.shade-grid .extra-card:nth-child(4n+1),.shade-grid .extra-card:nth-child(4n+2)){background:#e6f4ff;color:#163f76;border-color:#c3ddf8}
+body :is(a.button,a.form-link,.activity-sidebar a[aria-current=step],.activity-sidebar a:hover,main nav a:not(.secondary)){background:#173975;color:white;border-radius:13px}
+body a.secondary,body a.button.secondary{color:#163f76;background:#e6f4ff}
+body :is(.extra-fr,#activity-position){color:#48617c}
+body :is(th,td,hr,details,textarea){border-color:#d4e5f4}
+body summary{color:#17498f}
+body .activity-sidebar summary{color:#17498f}
+body .skybar{box-sizing:border-box;flex-wrap:wrap}
+body .skybar a{max-width:100%}
+.standalone body>header{background:var(--sea)}
+.standalone body>main>h1:first-of-type{background:var(--sea);padding:clamp(16px,3vw,30px);border-radius:18px;color:#102f55}
+body header h1 a{color:inherit}
+body :is(.layout,.activity-layout,main,article,nav,header)>*{min-width:0}
+body img{max-width:100%}
+@media(max-width:850px){.classroom header>nav{grid-column:1/-1;flex-wrap:wrap;justify-content:center}body .skybar{justify-content:center}body .skybar a:first-child{margin-inline:auto}body article{padding:16px}body table{max-width:100%;overflow-wrap:anywhere}}
+}
+@media screen{
+html body button[data-lang][aria-pressed=false]{background:#e6f4ff;color:#163f76}
+html body button[data-lang][aria-pressed=true]{background:#173975;color:#fff;box-shadow:inset 0 -3px #6ae2dd}
+}
