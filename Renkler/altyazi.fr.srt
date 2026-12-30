@@ -1,609 +1,1132 @@
 1
-00:00:00,000 --> 00:00:05,625
-Un matin, Ela et Mavi remarquèrent que
-les couleurs du village avaient disparu.
+00:00:00,550 --> 00:00:05,800
+Un matin, Ela et Mavi ont remarqué que les couleurs du village avaient disparu.
 
 2
-00:00:05,625 --> 00:00:12,083
-Un petit indice allait les entraîner dans
-une aventure pour les faire revenir.
+00:00:07,830 --> 00:00:12,890
+Un petit indice allait les entraîner dans une aventure pour retrouver les couleurs.
 
 3
-00:00:12,333 --> 00:00:18,500
-Mavi, regarde les toits des maisons ! La couleur
-des toits rouges a disparu pendant la nuit.
+00:00:16,240 --> 00:00:18,690
+Mavi, regarde les toits des maisons !
 
 4
-00:00:18,750 --> 00:00:23,333
-Les fleurs aussi sont toutes pâles. Hier, il y
-avait ici des fleurs jaunes, roses et violettes.
+00:00:19,490 --> 00:00:22,770
+Les toits rouges ont perdu leur couleur en une nuit.
 
 5
-00:00:23,583 --> 00:00:27,500
-Le bleu du lac a disparu aussi ! Notre village
-ressemble à un dessin sans couleurs.
+00:00:24,330 --> 00:00:26,480
+Les fleurs aussi ont l’air toutes pâles.
 
 6
-00:00:27,750 --> 00:00:32,583
-Regardons d'abord autour de nous. Nous
-trouverons peut-être un indice pour nous guider.
+00:00:27,330 --> 00:00:30,760
+Hier, il y avait ici des fleurs jaunes, roses et violettes.
 
 7
-00:00:32,833 --> 00:00:36,667
-D'accord, cherchons ensemble. Regarde
-d'en haut, et moi, je vais près des maisons.
+00:00:31,760 --> 00:00:33,480
+Même le bleu du lac a disparu !
 
 8
-00:00:36,917 --> 00:00:42,042
-Marché conclu ! Racontons-nous ce que nous
-trouvons pour ne manquer aucun détail.
+00:00:34,390 --> 00:00:37,540
+Notre village ressemble à un dessin sans couleurs.
 
 9
-00:00:42,292 --> 00:00:52,250
-Les feuilles de l'arbre sont toujours là. Mais leur
-couleur verte a disparu. Que leur est-il arrivé ?
+00:00:39,350 --> 00:00:41,180
+Regardons d’abord autour de nous.
 
 10
-00:00:52,500 --> 00:00:57,458
-Le nuage blanc a perdu sa couleur aussi. Je l'ai
-regardé d'en haut : on distingue à peine son contour.
+00:00:42,250 --> 00:00:45,600
+On trouvera peut-être un indice pour nous guider.
 
 11
-00:00:57,708 --> 00:01:03,708
-La porte orange de la maison s'ouvre encore. Ce ne sont
-donc pas les objets qui ont disparu, mais les couleurs !
+00:00:47,990 --> 00:00:49,640
+D’accord, cherchons ensemble.
 
 12
-00:01:03,958 --> 00:01:10,083
-Ela, regarde ! Il y a quelque chose d’écrit sur ce
-panneau. Est-ce lié à la disparition des couleurs ?
+00:00:50,430 --> 00:00:53,560
+Regarde d’en haut, moi, je vais près des maisons.
 
 13
-00:01:10,333 --> 00:01:14,542
-L’indice que nous cherchons est peut-être là. Allons voir de plus près !
+00:00:54,420 --> 00:00:55,470
+D’accord !
 
 14
-00:01:14,792 --> 00:01:18,792
-Doucement, Ela ! Lisons bien ce papier
-pour ne manquer aucun mot important.
+00:00:56,400 --> 00:00:59,240
+Disons-nous ce que nous trouvons…
 
 15
-00:01:19,042 --> 00:01:24,000
-Voici ce qui est écrit : les couleurs reviendront
-grâce à un dessin réalisé ensemble.
+00:01:01,240 --> 00:01:04,980
+comme ça, aucun détail ne nous échappera. Regardons tout.
 
 16
-00:01:24,250 --> 00:01:29,375
-Un dessin réalisé ensemble ? Alors, il faut nous entraider !
+00:01:08,460 --> 00:01:10,740
+Les feuilles de l’arbre sont toujours là.
 
 17
-00:01:29,625 --> 00:01:34,208
-Mais que va-t-on dessiner ? Ce serait
-difficile de tout peindre en même temps.
+00:01:12,530 --> 00:01:14,770
+Mais elles ont perdu leur couleur verte.
 
 18
-00:01:34,458 --> 00:01:39,542
-Partageons d'abord nos idées, puis
-décidons ensemble par quoi commencer.
+00:01:15,660 --> 00:01:17,640
+Qu’est-il arrivé aux feuilles ?
 
 19
-00:01:39,792 --> 00:01:43,917
-Je voudrais dessiner une maison au toit rouge.
-Nous pourrions ajouter des fleurs à côté.
+00:01:19,320 --> 00:01:21,970
+Le nuage blanc aussi a perdu sa couleur.
 
 20
-00:01:44,167 --> 00:01:47,667
-Et moi, je voudrais un lac bleu. Notre
-dessin ressemblera ainsi à notre village.
+00:01:23,870 --> 00:01:25,150
+J’ai regardé d’en haut.
 
 21
-00:01:48,542 --> 00:01:54,000
-J'ai préparé trois cartes : la maison, les fleurs
-et le lac. Choisissons d'abord leur place.
+00:01:25,590 --> 00:01:29,360
+On distingue à peine le bord du nuage. Comme il est pâle !
 
 22
-00:01:54,250 --> 00:01:59,083
-Commençons par la maison. Avec son toit
-rouge et sa porte orange, elle sera à gauche.
+00:01:30,330 --> 00:01:32,960
+La porte orange de la maison s’ouvre toujours.
 
 23
-00:01:59,333 --> 00:02:04,833
-Ajoutons ensuite les fleurs. Les fleurs jaunes,
-roses et violettes seront près de la maison.
+00:01:33,760 --> 00:01:37,280
+Ce sont donc les couleurs qui ont disparu, pas les objets !
 
 24
-00:02:05,083 --> 00:02:09,417
-Puis nous peindrons le lac. L'eau bleue sera à droite du dessin.
+00:01:38,710 --> 00:01:39,900
+Ela, regarde !
 
 25
-00:02:09,667 --> 00:02:13,542
-N'oublions pas les feuilles vertes de l'arbre et le nuage blanc au-dessus.
+00:01:40,810 --> 00:01:42,900
+Il y a quelque chose d’écrit sur ce panneau.
 
 26
-00:02:13,792 --> 00:02:21,250
-Super ! D'abord la maison, puis les fleurs, puis le lac.
-Avec l'arbre et le nuage, notre dessin sera terminé !
+00:01:45,470 --> 00:01:48,860
+Ça aurait un rapport avec la disparition des couleurs ?
 
 27
-00:02:21,500 --> 00:02:25,917
-J'ai trouvé la peinture rouge pour le toit et l'orange
-pour la porte. Elles sont toutes les deux ici !
+00:01:50,180 --> 00:01:52,490
+L’indice qu’on cherche est peut-être là.
 
 28
-00:02:26,167 --> 00:02:30,375
-La peinture bleue pour le lac est ici.
-Mettons aussi la verte de côté pour l'arbre.
+00:01:53,380 --> 00:01:55,280
+Allons voir de plus près !
 
 29
-00:02:30,625 --> 00:02:36,667
-Les peintures jaune, rose et violette sont prêtes
-pour les fleurs. La blanche attend le nuage.
+00:01:58,410 --> 00:01:59,760
+Doucement, Ela !
 
 30
-00:02:36,917 --> 00:02:40,708
-Avant de changer de couleur, nous pouvons
-nettoyer le pinceau dans ce pot d'eau.
+00:02:00,560 --> 00:02:04,570
+Lisons bien ce papier pour ne manquer aucun mot important.
 
 31
-00:02:40,958 --> 00:02:48,500
-Merci ! Je vais peindre le dessin. Peux-tu
-m'aider à trouver la bonne peinture ?
+00:02:05,580 --> 00:02:07,080
+Voici ce qui est écrit :
 
 32
-00:02:48,750 --> 00:02:52,583
-Bien sûr ! Pendant que tu peindras, je
-te rappellerai les couleurs et notre plan.
+00:02:07,920 --> 00:02:11,260
+Les couleurs reviendront grâce à un dessin fait ensemble.
 
 33
-00:02:52,833 --> 00:02:58,375
-Je peins d'abord le toit de la maison en rouge.
-Je passe doucement mon pinceau sur le toit.
+00:02:12,770 --> 00:02:14,480
+Un dessin fait ensemble ?
 
 34
-00:02:58,625 --> 00:03:02,958
-Le toit rouge commence à apparaître ! Regarde, il
-ne reste plus d'endroit vide, même dans les coins.
+00:02:16,000 --> 00:02:19,900
+Alors, il faut qu’on s’entraide ! Faisons-le ensemble !
 
 35
-00:03:03,208 --> 00:03:08,958
-Maintenant, je peins la porte en orange. Le toit
-rouge et la porte orange vont très bien ensemble.
+00:02:20,830 --> 00:02:24,320
+Mais que mettre dans le dessin ? Réfléchissons.
 
 36
-00:03:09,208 --> 00:03:13,792
-L'un est rouge, l'autre est orange. Ces deux
-couleurs se ressemblent, mais elles sont différentes.
+00:02:25,070 --> 00:02:27,990
+Ce sera peut-être difficile de tout peindre à la fois.
 
 37
-00:03:14,042 --> 00:03:19,583
-Notre maison est prête ! Son toit est rouge et sa
-porte est orange. Maintenant, je nettoie mon pinceau.
+00:02:28,790 --> 00:02:30,970
+Proposons d’abord nos idées…
 
 38
-00:03:19,833 --> 00:03:23,750
-Je coche la première carte. Les fleurs attendent encore leur tour.
+00:02:33,500 --> 00:02:36,680
+puis décidons ensemble par quoi commencer.
 
 39
-00:03:24,000 --> 00:03:29,500
-Oh non, j’ai heurté le pot de peinture ! Un peu
-de peinture a coulé par terre. Ça me rend triste.
+00:02:38,320 --> 00:02:41,090
+Je veux dessiner une maison au toit rouge.
 
 40
-00:03:29,750 --> 00:03:34,375
-Attends, Ela. Redressons d'abord le pot, puis
-nettoyons ensemble la peinture renversée.
+00:02:42,380 --> 00:02:44,390
+On peut ajouter des fleurs à côté.
 
 41
-00:03:34,625 --> 00:03:39,542
-Notre dessin n'est pas abîmé, n'est-ce pas ?
-Avons-nous assez de peinture pour recommencer ?
+00:02:46,320 --> 00:02:48,090
+Et moi, je veux un lac bleu.
 
 42
-00:03:39,792 --> 00:03:44,042
-Notre dessin va bien. J'ai apporté un chiffon.
-N'abandonnons pas à cause d'un petit accident.
+00:02:49,230 --> 00:02:52,070
+Comme ça, notre dessin ressemblera à notre village.
 
 43
-00:03:44,292 --> 00:03:49,333
-Tu as raison ! Avec ton aide, c'est plus
-facile. Maintenant, je suis prête à continuer.
+00:02:53,300 --> 00:02:54,800
+J’ai préparé trois cartes :
 
 44
-00:03:49,583 --> 00:03:53,708
-Nous avons mis le pot en sécurité. Prenons
-maintenant le pinceau propre pour les fleurs.
+00:02:55,390 --> 00:02:57,270
+la maison, les fleurs et le lac.
 
 45
-00:03:53,958 --> 00:04:05,292
-C'est au tour des fleurs ! Je peins celle de
-gauche en jaune. Elle brille comme le soleil.
+00:02:57,880 --> 00:02:59,880
+Choisissons d’abord où les placer.
 
 46
-00:04:05,542 --> 00:04:09,958
-La fleur jaune est terminée. Quelle peinture
-avions-nous mise de côté pour celle du milieu ?
+00:03:00,810 --> 00:03:02,250
+Commençons par la maison.
 
 47
-00:04:10,208 --> 00:04:14,625
-La peinture rose ! Je peins les pétales de la fleur du milieu en rose.
+00:03:03,410 --> 00:03:07,300
+Avec son toit rouge et sa porte orange, plaçons-la à gauche du dessin.
 
 48
-00:04:14,875 --> 00:04:18,875
-La fleur rose est prête aussi. Voici la peinture
-violette pour la dernière fleur, à droite.
+00:03:08,590 --> 00:03:10,320
+Ajoutons ensuite les fleurs.
 
 49
-00:04:19,125 --> 00:04:26,500
-J'ai nettoyé mon pinceau. Je peins la dernière fleur en
-violet. Jaune, rose et violet : trois couleurs différentes !
+00:03:11,350 --> 00:03:15,590
+Mettons les fleurs jaunes, roses et violettes près de la maison.
 
 50
-00:04:26,750 --> 00:04:32,667
-Les fleurs sont terminées ! Le toit rouge et la porte
-orange gardent aussi leurs couleurs. Au tour du lac.
+00:03:16,660 --> 00:03:18,630
+Peignons le lac en dernier.
 
 51
-00:04:32,917 --> 00:04:39,292
-J'ai nettoyé mon pinceau. Je peins le lac en bleu, du bord vers le milieu.
+00:03:19,870 --> 00:03:22,870
+Plaçons l’eau bleue à droite de notre dessin.
 
 52
-00:04:39,542 --> 00:04:46,292
-Regarde, l'eau devient bleue ! Les fleurs
-jaunes, roses et violettes sont à côté du lac.
+00:03:24,220 --> 00:03:30,890
+N’oublions pas les feuilles vertes de l’arbre et le nuage blanc là-haut.
 
 53
-00:04:46,542 --> 00:04:51,125
-Je dessine de petites vagues sur le lac. On dirait que l'eau bleue ondule.
+00:03:31,840 --> 00:03:32,890
+Super !
 
 54
-00:04:51,375 --> 00:04:57,167
-La maison, les fleurs et le lac sont terminés.
-Mais je vois encore deux endroits sans couleur.
+00:03:33,630 --> 00:03:37,550
+D’abord la maison, puis les fleurs, puis le lac.
 
 55
-00:04:57,417 --> 00:05:02,792
-Les feuilles de l'arbre et le nuage ! Notre dessin
-sera terminé quand nous les aurons peints.
+00:03:40,180 --> 00:03:43,680
+Une fois l’arbre et le nuage terminés, notre dessin sera prêt !
 
 56
-00:05:03,042 --> 00:05:07,875
-Les peintures verte et blanche sont prêtes.
-Va près de l'arbre, je vais rapprocher les pots.
+00:03:46,440 --> 00:03:50,370
+J’ai trouvé du rouge pour le toit et de l’orange pour la porte.
 
 57
-00:05:08,125 --> 00:05:13,917
-Maintenant, je peins les feuilles de l'arbre en
-vert. Je n'oublierai ni les petites ni les grandes.
+00:03:51,160 --> 00:03:52,360
+Les deux sont là !
 
 58
-00:05:14,167 --> 00:05:18,625
-Les feuilles vertes apparaissent. On dirait que notre arbre reprend vie !
+00:03:55,150 --> 00:03:57,100
+Voici le bleu pour le lac.
 
 59
-00:05:18,875 --> 00:05:26,125
-Au tour du nuage. J'ai pris la peinture blanche. Je peins le
-nuage en blanc et je termine soigneusement son contour.
+00:03:57,670 --> 00:04:00,280
+Mettons aussi le vert de côté, près de l’arbre.
 
 60
-00:05:26,375 --> 00:05:31,042
-On voit bien le nuage blanc, maintenant. Il
-flotte tranquillement au-dessus de l'arbre vert.
+00:04:01,390 --> 00:04:05,100
+Le jaune, le rose et le violet sont prêts pour les fleurs.
 
 61
-00:05:31,292 --> 00:05:35,625
-Peux-tu regarder ? Avons-nous laissé
-un endroit sans couleur dans le dessin ?
+00:04:06,120 --> 00:04:08,130
+Et le blanc attend le nuage.
 
 62
-00:05:35,875 --> 00:05:43,667
-Le toit, la porte, les fleurs, le lac et le nuage sont
-prêts. Peignons aussi le ciel, l'herbe et le corbeau !
+00:04:10,320 --> 00:04:12,360
+Avant de changer de couleur,
 
 63
-00:05:43,917 --> 00:05:48,333
-Je peins le ciel en bleu. Le nuage blanc est encore plus joli.
+00:04:13,330 --> 00:04:15,770
+on peut rincer le pinceau dans ce pot d’eau.
 
 64
-00:05:48,583 --> 00:05:53,042
-Le lac et le ciel sont bleus. Le bleu apparaît
-à deux endroits dans notre dessin !
+00:04:18,720 --> 00:04:19,820
+Merci !
 
 65
-00:05:53,292 --> 00:05:57,417
-Maintenant, je peins l'herbe en vert. De la
-même couleur que les feuilles de l'arbre !
+00:04:20,530 --> 00:04:21,990
+Je vais peindre le dessin.
 
 66
-00:05:57,667 --> 00:06:01,708
-Il y a un corbeau sur la branche. De quelle couleur vas-tu le peindre ?
+00:04:25,200 --> 00:04:28,420
+Tu veux bien m’aider à trouver la peinture qu’il faut ?
 
 67
-00:06:01,958 --> 00:06:05,125
-Je peins le corbeau en noir. Ce corbeau est noir !
+00:04:31,280 --> 00:04:32,330
+Bien sûr !
 
 68
-00:06:05,375 --> 00:06:08,792
-On remarque tout de suite le corbeau noir sous le nuage blanc.
+00:04:32,810 --> 00:04:36,240
+Pendant que tu peins, je te rappellerai les couleurs et notre plan.
 
 69
-00:06:09,042 --> 00:06:13,583
-Le ciel est bleu, l'herbe est verte. Notre corbeau noir est prêt aussi !
+00:04:36,790 --> 00:04:39,640
+Je peins d’abord le toit de la maison en rouge.
 
 70
-00:06:13,833 --> 00:06:17,625
-Toutes les couleurs sont là. Apportons le dessin sur la place du village !
+00:04:45,670 --> 00:04:48,730
+Je passe doucement mon pinceau sur le toit.
 
 71
-00:06:17,875 --> 00:06:25,500
-Mavi, regarde ! Les toits des maisons du village
-redeviennent rouges ! Les portes sont orange !
+00:04:52,350 --> 00:04:54,410
+Le toit rouge commence à apparaître !
 
 72
-00:06:25,750 --> 00:06:31,333
-Regarde les fleurs, Ela ! Le jaune, le rose et
-le violet reviennent. Le lac est bleu aussi !
+00:04:54,870 --> 00:04:57,360
+Regarde, même les coins sont bien remplis.
 
 73
-00:06:31,583 --> 00:06:36,583
-Les feuilles et l'herbe sont vertes, le ciel est
-bleu. Le corbeau noir est sur sa branche !
+00:04:58,260 --> 00:05:01,140
+Maintenant, je peins la porte en orange.
 
 74
-00:06:36,833 --> 00:06:41,417
-Les couleurs du dessin se sont répandues dans
-notre village. Tout est redevenu comme avant.
+00:05:06,260 --> 00:05:10,120
+Le toit rouge et la porte orange vont très bien ensemble.
 
 75
-00:06:41,667 --> 00:06:46,167
-Nous avons réussi ! Nous avons bien fait de résoudre
-le problème quand la peinture s'est renversée.
+00:05:11,680 --> 00:05:14,250
+L’un est rouge, l’autre est orange.
 
 76
-00:06:46,167 --> 00:06:48,333
-Nous avons pu terminer le dessin.
+00:05:15,110 --> 00:05:18,500
+Les deux couleurs se ressemblent mais elles sont différentes.
 
 77
-00:06:48,583 --> 00:06:55,458
-Oui ! Je t'ai rappelé les peintures, et tu as peint le
-dessin. Maintenant, tout le monde peut voir ces couleurs.
+00:05:20,850 --> 00:05:22,180
+Notre maison est prête !
 
 78
-00:06:55,708 --> 00:07:02,250
-Accrochons notre dessin sur le panneau de la place. On
-remarque tout de suite le toit rouge et la porte orange.
+00:05:23,610 --> 00:05:26,130
+Son toit est rouge et sa porte est orange.
 
 79
-00:07:02,500 --> 00:07:09,250
-Près du lac bleu, il y a des fleurs jaunes, roses
-et violettes. Elles vont très bien ensemble.
+00:05:26,410 --> 00:05:28,240
+Maintenant, je rince mon pinceau.
 
 80
-00:07:09,500 --> 00:07:14,917
-L'arbre vert tend ses branches vers le nuage blanc.
-Toutes les couleurs du village sont dans notre dessin !
+00:05:29,220 --> 00:05:31,830
+Je fais une marque à côté de la première carte.
 
 81
-00:07:15,167 --> 00:07:17,333
-L'indice que nous avons trouvé nous a menés jusqu'ici.
+00:05:32,350 --> 00:05:34,860
+Les fleurs attendent encore leur tour.
 
 82
-00:07:17,333 --> 00:07:20,500
-Sans cette feuille, nous chercherions peut-être encore les couleurs.
+00:05:36,160 --> 00:05:38,660
+Oh non, j’ai heurté le pot de peinture !
 
 83
-00:07:20,750 --> 00:07:25,417
-Chaque fois que je regarderai ce dessin, je me souviendrai
-de la façon dont nous avons fait revenir les couleurs.
+00:05:39,560 --> 00:05:42,760
+Un peu de peinture s’est renversée par terre. Ça me fait de la peine.
 
 84
-00:07:25,667 --> 00:07:29,000
-Et moi, je me souviendrai que nous avons
-recommencé après avoir renversé la peinture.
+00:05:44,450 --> 00:05:46,120
+Je vais vite redresser le pot.
 
 85
-00:07:29,000 --> 00:07:30,250
-Heureusement, nous n'avons pas abandonné !
+00:05:47,410 --> 00:05:49,710
+Mavi, tu m’aides à nettoyer ?
 
 86
-00:07:30,500 --> 00:07:37,542
-Notre village est de nouveau plein de couleurs ! Sans ton
-aide pour trouver les peintures, cela aurait été moins facile.
+00:05:52,200 --> 00:05:53,310
+Et notre dessin ?
 
 87
-00:07:37,792 --> 00:07:43,292
-Et toi, tu as bien utilisé ton pinceau, Ela. En nous
-aidant, nous avons rendu le travail plus facile.
+00:05:54,190 --> 00:05:56,860
+Il nous reste assez de peinture pour continuer ?
 
 88
-00:07:43,542 --> 00:07:49,417
-Reposons-nous un peu. On dirait que ce nuage
-blanc regarde notre dessin en souriant !
+00:05:58,890 --> 00:06:00,510
+Bien sûr que je vais t’aider !
 
 89
-00:07:49,667 --> 00:07:54,667
-Moi, je vais me poser sur les fleurs près du lac bleu.
-Quel bonheur de retrouver notre village coloré !
+00:06:00,790 --> 00:06:03,420
+Notre dessin est intact et on a assez de peinture.
 
 90
-00:07:54,917 --> 00:08:00,250
-Notre histoire est terminée. Jouons maintenant avec
-les couleurs que nous avons vues dans le dessin.
+00:06:03,810 --> 00:06:05,140
+Tiens, voici le chiffon.
 
 91
-00:08:00,500 --> 00:08:05,500
-Dis-le d'abord toi-même. Ensuite, nous vérifierons
-ensemble. Si tu es prêt, voici la première couleur !
+00:06:08,100 --> 00:06:09,740
+Merci, Mavi !
 
 92
-00:08:05,750 --> 00:08:06,958
-Quelle est cette couleur ? Dis-le.
+00:06:10,200 --> 00:06:11,550
+On a nettoyé ensemble.
 
 93
-00:08:10,958 --> 00:08:13,208
-Cette couleur, c'est le violet. Elle s'appelle violet.
+00:06:11,720 --> 00:06:13,390
+Maintenant, on peut continuer.
 
 94
-00:08:13,458 --> 00:08:14,833
-Quelle est cette couleur ? Dis-le.
+00:06:13,590 --> 00:06:14,980
+Le sol est tout propre !
 
 95
-00:08:18,833 --> 00:08:22,417
-Cette couleur, c'est le jaune. Elle s'appelle jaune.
+00:06:15,980 --> 00:06:19,440
+Je vais tremper mon pinceau dans le jaune. Au tour du jaune !
 
 96
-00:08:22,667 --> 00:08:24,833
-Quelle est cette couleur ? Dis-le.
+00:06:21,530 --> 00:06:23,410
+Au tour des fleurs !
 
 97
-00:08:28,833 --> 00:08:32,125
-Cette couleur, c'est le blanc. Elle s'appelle blanc.
+00:06:25,150 --> 00:06:27,560
+Je peins la fleur de gauche en jaune.
 
 98
-00:08:32,375 --> 00:08:33,792
-Quelle est cette couleur ? Dis-le.
+00:06:32,490 --> 00:06:34,090
+Elle brille comme le soleil.
 
 99
-00:08:37,792 --> 00:08:41,125
-Cette couleur, c'est le rouge. Elle s'appelle rouge.
+00:06:35,160 --> 00:06:36,770
+La fleur jaune est terminée !
 
 100
-00:08:41,375 --> 00:08:43,167
-Quelle est cette couleur ? Dis-le.
+00:06:37,400 --> 00:06:40,690
+Préparons le rose pour la fleur du milieu.
 
 101
-00:08:47,167 --> 00:08:50,167
-C’est de l’orange. Cette couleur s’appelle orange.
+00:06:44,140 --> 00:06:48,410
+Je peins en rose les pétales de la fleur du milieu.
 
 102
-00:08:50,417 --> 00:08:51,875
-Quelle est cette couleur ? Dis-le.
+00:06:49,800 --> 00:06:51,470
+La fleur rose aussi est prête.
 
 103
-00:08:55,875 --> 00:08:58,792
-Cette couleur, c'est le bleu. Elle s'appelle bleu.
+00:06:53,360 --> 00:06:56,080
+Voici le violet pour la dernière fleur, à droite.
 
 104
-00:08:59,042 --> 00:09:00,250
-Quelle est cette couleur ? Dis-le.
+00:06:57,040 --> 00:06:58,420
+J’ai rincé mon pinceau.
 
 105
-00:09:04,250 --> 00:09:07,750
-Cette couleur, c'est le rose. Elle s'appelle rose.
+00:07:00,400 --> 00:07:02,460
+Je peins la dernière fleur en violet.
 
 106
-00:09:08,000 --> 00:09:09,792
-Quelle est cette couleur ? Dis-le.
+00:07:03,830 --> 00:07:05,940
+Jaune, rose et violet…
 
 107
-00:09:13,792 --> 00:09:17,208
-Cette couleur, c'est le vert. Elle s'appelle vert.
+00:07:06,580 --> 00:07:09,090
+Tous différents ! Trois couleurs distinctes !
 
 108
-00:09:17,458 --> 00:09:19,292
-Quelle est cette couleur ? Dis-le.
+00:07:10,330 --> 00:07:11,830
+Les fleurs sont terminées !
 
 109
-00:09:23,292 --> 00:09:26,833
-Cette couleur, c'est le noir. Elle s'appelle noir.
+00:07:13,040 --> 00:07:16,980
+Le toit rouge et la porte orange de la maison ont gardé leurs couleurs.
 
 110
-00:09:27,083 --> 00:09:32,667
-Regardons maintenant tout le dessin. Trouve la
-couleur que nous disons et nomme l’objet qui la porte.
+00:07:18,230 --> 00:07:19,280
+Au tour du lac.
 
 111
-00:09:32,917 --> 00:09:35,333
-Où vois-tu de l’orange dans le dessin ? Montre et dis-le.
+00:07:24,740 --> 00:07:26,050
+J’ai rincé mon pinceau.
 
 112
-00:09:39,333 --> 00:09:43,083
-L’orange est sur la porte de la maison. La porte orange.
+00:07:27,500 --> 00:07:30,890
+Je peins le lac en bleu en commençant par le bord.
 
 113
-00:09:43,333 --> 00:09:46,042
-Où vois-tu du vert dans le dessin ? Montre et dis-le.
+00:07:32,080 --> 00:07:37,020
+Et voilà, le lac est tout bleu, au centre comme au bord !
 
 114
-00:09:50,042 --> 00:09:55,583
-Le vert est dans les feuilles de l'arbre et dans
-l'herbe. Les feuilles et l'herbe sont vertes.
+00:07:41,560 --> 00:07:44,160
+On dirait un vrai lac !
 
 115
-00:09:55,833 --> 00:09:58,167
-Où vois-tu du rose dans le dessin ? Montre et dis-le.
+00:07:45,540 --> 00:07:49,650
+On voit aussi les fleurs jaunes, roses et violettes près du lac.
 
 116
-00:10:02,167 --> 00:10:05,792
-Le rose est sur une fleur. La fleur du milieu est rose.
+00:07:51,860 --> 00:07:54,090
+Je dessine de petites vagues sur le lac.
 
 117
-00:10:06,042 --> 00:10:08,542
-Où vois-tu du blanc dans le dessin ? Montre et dis-le.
+00:07:55,330 --> 00:07:57,920
+On dirait que l’eau bleue ondule.
 
 118
-00:10:12,542 --> 00:10:15,708
-Le blanc est dans le nuage. Le nuage du haut est blanc.
+00:07:59,370 --> 00:08:01,580
+La maison, les fleurs et le lac sont prêts.
 
 119
-00:10:15,958 --> 00:10:18,375
-Où vois-tu du bleu dans le dessin ? Montre et dis-le.
+00:08:01,590 --> 00:08:05,380
+Et maintenant, on fait quoi, Ela ?
 
 120
-00:10:22,375 --> 00:10:26,583
-Le bleu est dans le lac et dans le ciel. Le lac et le ciel sont bleus.
+00:08:06,030 --> 00:08:08,310
+Peignons d’abord les feuilles de l’arbre,
 
 121
-00:10:26,833 --> 00:10:29,167
-Où vois-tu du violet dans le dessin ? Montre et dis-le.
+00:08:08,610 --> 00:08:10,050
+puis le nuage.
 
 122
-00:10:33,167 --> 00:10:36,208
-Le violet est sur une fleur. La fleur de droite est violette.
+00:08:13,730 --> 00:08:15,390
+On a du vert pour les feuilles
 
 123
-00:10:36,458 --> 00:10:39,458
-Où vois-tu du rouge dans le dessin ? Montre et dis-le.
+00:08:17,360 --> 00:08:19,460
+et du blanc pour le nuage.
 
 124
-00:10:43,458 --> 00:10:47,375
-Le rouge est sur le toit de la maison. Le toit rouge.
+00:08:24,240 --> 00:08:27,180
+Maintenant, je peins les feuilles de l’arbre en vert.
 
 125
-00:10:47,625 --> 00:10:50,333
-Où vois-tu du jaune dans le dessin ? Montre et dis-le.
+00:08:29,630 --> 00:08:33,920
+La petite feuille et la grande sont toutes vertes !
 
 126
-00:10:54,333 --> 00:10:57,667
-Le jaune est sur une fleur. La fleur de gauche est jaune.
+00:08:36,430 --> 00:08:38,490
+Les feuilles vertes apparaissent.
 
 127
-00:10:57,917 --> 00:11:00,542
-Où vois-tu du noir dans le dessin ? Montre et dis-le.
+00:08:38,880 --> 00:08:41,370
+On dirait que notre arbre reprend vie !
 
 128
-00:11:04,542 --> 00:11:07,917
-Le noir est sur le corbeau perché sur la branche. Le corbeau est noir.
+00:08:42,750 --> 00:08:43,890
+Au tour du nuage.
 
 129
-00:11:08,167 --> 00:11:12,917
-Quelle est ta couleur préférée ? Complète
-la phrase : « Ma couleur préférée est… »
+00:08:46,770 --> 00:08:48,450
+J’ai pris la peinture blanche.
 
 130
-00:11:18,917 --> 00:11:24,958
-Ma couleur préférée est le jaune. Ta réponse peut être
-différente. Chacun peut aimer une couleur différente.
+00:08:50,100 --> 00:08:52,130
+Je peins le nuage en blanc
 
 131
-00:11:25,208 --> 00:11:28,833
-Regarde autour de toi. Trouve quelque chose
-de ta couleur préférée et dis sa couleur.
+00:08:52,900 --> 00:08:55,550
+et je termine soigneusement les contours.
 
 132
-00:11:34,833 --> 00:11:39,000
-Ela et Mavi ont fait revenir les couleurs du village.
+00:08:56,640 --> 00:08:59,090
+On distingue bien le nuage blanc maintenant.
 
 133
-00:11:39,000 --> 00:11:44,833
-À toi maintenant de faire un dessin et
-de raconter quelles couleurs tu utilises.
+00:09:00,460 --> 00:09:03,180
+Il flotte paisiblement au-dessus de l’arbre vert.
+
+134
+00:09:05,200 --> 00:09:06,810
+Tu peux jeter un coup d’œil ?
+
+135
+00:09:07,140 --> 00:09:10,450
+Est-ce qu’on a oublié de colorier une partie du dessin ?
+
+136
+00:09:11,210 --> 00:09:16,900
+Le toit… la porte… les fleurs… le lac et le nuage, c’est fait.
+
+137
+00:09:19,840 --> 00:09:23,630
+Peignons aussi le ciel, l’herbe et le corbeau !
+
+138
+00:09:24,110 --> 00:09:26,400
+Je peins le ciel en bleu.
+
+139
+00:09:27,100 --> 00:09:29,710
+Le nuage blanc est encore plus beau maintenant.
+
+140
+00:09:32,120 --> 00:09:34,500
+Le lac et le ciel sont tous les deux bleus.
+
+141
+00:09:35,350 --> 00:09:38,130
+Il y a du bleu à deux endroits dans notre dessin !
+
+142
+00:09:39,100 --> 00:09:41,550
+Maintenant, je peins l’herbe en vert.
+
+143
+00:09:42,740 --> 00:09:45,390
+C’est la même couleur que les feuilles de l’arbre !
+
+144
+00:09:46,590 --> 00:09:48,430
+Il y a un corbeau sur la branche.
+
+145
+00:09:49,000 --> 00:09:51,050
+De quelle couleur vas-tu le peindre ?
+
+146
+00:09:54,250 --> 00:09:56,260
+Je peins le corbeau en noir.
+
+147
+00:09:57,110 --> 00:09:58,550
+Ce corbeau est noir !
+
+148
+00:10:00,090 --> 00:10:01,360
+Le corbeau noir
+
+149
+00:10:01,890 --> 00:10:04,860
+se voit tout de suite sous le nuage blanc.
+
+150
+00:10:05,830 --> 00:10:08,860
+Le ciel est bleu, l’herbe est verte.
+
+151
+00:10:09,740 --> 00:10:11,660
+Notre corbeau noir est terminé aussi !
+
+152
+00:10:12,300 --> 00:10:14,000
+Toutes les couleurs sont là !
+
+153
+00:10:14,690 --> 00:10:16,950
+Soulevons un peu notre dessin.
+
+154
+00:10:20,430 --> 00:10:21,550
+Mavi, regarde !
+
+155
+00:10:21,740 --> 00:10:25,680
+Les toits des maisons du village commencent à redevenir rouges !
+
+156
+00:10:26,580 --> 00:10:28,420
+Les portes sont devenues orange !
+
+157
+00:10:33,280 --> 00:10:34,930
+Regarde les fleurs, Ela !
+
+158
+00:10:35,740 --> 00:10:39,010
+Le jaune, le rose et le violet reviennent.
+
+159
+00:10:39,830 --> 00:10:41,610
+Le lac aussi est redevenu bleu !
+
+160
+00:10:42,340 --> 00:10:45,920
+Les feuilles et l’herbe sont vertes, le ciel est bleu.
+
+161
+00:10:46,980 --> 00:10:49,100
+Et le corbeau noir est sur sa branche !
+
+162
+00:10:51,360 --> 00:10:53,780
+Les couleurs du dessin ont gagné tout le village.
+
+163
+00:10:54,390 --> 00:10:56,820
+Tout est redevenu comme avant.
+
+164
+00:10:59,750 --> 00:11:00,800
+On a réussi !
+
+165
+00:11:01,010 --> 00:11:04,520
+On a bien fait de s’arrêter pour régler le problème de la peinture renversée.
+
+166
+00:11:04,790 --> 00:11:06,940
+On a pu terminer notre dessin.
+
+167
+00:11:12,340 --> 00:11:13,290
+Oui !
+
+168
+00:11:13,360 --> 00:11:17,190
+Moi, je t’ai rappelé les couleurs et toi, tu as peint le dessin.
+
+169
+00:11:19,940 --> 00:11:23,160
+Maintenant, apportons notre dessin au panneau de la place.
+
+170
+00:11:24,810 --> 00:11:26,420
+Nous voilà devant le panneau.
+
+171
+00:11:27,770 --> 00:11:29,650
+Accrochons notre dessin ici.
+
+172
+00:11:32,790 --> 00:11:34,790
+Le toit rouge et la porte orange
+
+173
+00:11:35,400 --> 00:11:37,240
+attirent tout de suite le regard.
+
+174
+00:11:39,240 --> 00:11:43,630
+À côté du lac bleu, il y a des fleurs jaunes, roses et violettes.
+
+175
+00:11:44,960 --> 00:11:46,750
+Elles vont très bien ensemble.
+
+176
+00:11:51,720 --> 00:11:54,750
+L’arbre vert s’étire vers le nuage blanc.
+
+177
+00:11:55,790 --> 00:11:58,450
+Toutes les couleurs du village sont dans notre dessin !
+
+178
+00:12:01,090 --> 00:12:05,690
+L’indice qu’on a trouvé nous a menés ici. Ici même !
+
+179
+00:12:08,410 --> 00:12:10,110
+Si on n’avait pas vu ce papier,
+
+180
+00:12:10,120 --> 00:12:12,440
+on chercherait peut-être encore les couleurs.
+
+181
+00:12:13,220 --> 00:12:16,040
+Chaque fois que je verrai ce dessin,
+
+182
+00:12:16,660 --> 00:12:19,910
+je me rappellerai comment on a retrouvé les couleurs.
+
+183
+00:12:22,400 --> 00:12:24,360
+Et moi, je me rappellerai
+
+184
+00:12:24,860 --> 00:12:27,710
+comment on a repris après avoir renversé la peinture.
+
+185
+00:12:33,930 --> 00:12:35,920
+Heureusement qu’on n’a pas abandonné !
+
+186
+00:12:40,050 --> 00:12:42,110
+Notre village a retrouvé ses couleurs !
+
+187
+00:12:42,990 --> 00:12:47,710
+Sans toi pour trouver les peintures, on aurait eu bien plus de mal à finir le dessin.
+
+188
+00:12:50,740 --> 00:12:53,510
+Toi aussi, tu as manié ton pinceau avec soin, Ela.
+
+189
+00:12:56,160 --> 00:12:59,440
+En nous entraidant, on s’est facilité la tâche.
+
+190
+00:13:03,790 --> 00:13:05,540
+Reposons-nous un peu.
+
+191
+00:13:06,370 --> 00:13:10,040
+On dirait que ce nuage blanc regarde notre dessin et nous sourit !
+
+192
+00:13:12,700 --> 00:13:15,900
+Moi, je vais me rapprocher un peu des fleurs sur ce mur.
+
+193
+00:13:17,620 --> 00:13:21,620
+Nous revoilà dans notre village coloré ! Bon retour !
+
+194
+00:13:24,310 --> 00:13:25,980
+Notre histoire s’arrête ici.
+
+195
+00:13:31,500 --> 00:13:35,640
+Jouons maintenant avec les couleurs que tu vois sur le dessin.
+
+196
+00:13:37,490 --> 00:13:38,930
+À toi de répondre d’abord.
+
+197
+00:13:39,520 --> 00:13:41,940
+Ensuite, on vérifiera la réponse ensemble.
+
+198
+00:13:43,020 --> 00:13:45,010
+Tout est prêt ? Voici la première couleur !
+
+199
+00:13:48,250 --> 00:13:49,480
+C’est quelle couleur ?
+
+200
+00:13:50,210 --> 00:13:50,990
+Dis-le.
+
+201
+00:13:53,940 --> 00:13:55,240
+C’est du violet.
+
+202
+00:13:56,520 --> 00:13:58,400
+Cette couleur s’appelle le violet.
+
+203
+00:14:02,960 --> 00:14:04,180
+C’est quelle couleur ?
+
+204
+00:14:04,560 --> 00:14:05,400
+Dis-le.
+
+205
+00:14:05,920 --> 00:14:07,640
+C’est du jaune.
+
+206
+00:14:08,870 --> 00:14:11,280
+Cette couleur s’appelle le jaune. Jaune !
+
+207
+00:14:13,310 --> 00:14:14,530
+C’est quelle couleur ?
+
+208
+00:14:15,260 --> 00:14:16,170
+Dis-le.
+
+209
+00:14:19,070 --> 00:14:20,360
+C’est du blanc.
+
+210
+00:14:21,030 --> 00:14:24,860
+Cette couleur s’appelle le blanc. Allez, à toi de le dire : blanc !
+
+211
+00:14:25,860 --> 00:14:27,040
+C’est quelle couleur ?
+
+212
+00:14:28,150 --> 00:14:29,050
+Dis-le.
+
+213
+00:14:32,280 --> 00:14:33,930
+C’est du rouge.
+
+214
+00:14:35,020 --> 00:14:37,870
+Cette couleur s’appelle le rouge. Rouge !
+
+215
+00:14:38,960 --> 00:14:40,180
+C’est quelle couleur ?
+
+216
+00:14:40,490 --> 00:14:41,540
+Dis-le.
+
+217
+00:14:45,470 --> 00:14:47,000
+C’est orange.
+
+218
+00:14:48,660 --> 00:14:50,610
+Cette couleur s’appelle « orange ».
+
+219
+00:14:52,200 --> 00:14:53,420
+C’est quelle couleur ?
+
+220
+00:14:53,950 --> 00:14:55,000
+Dis-le.
+
+221
+00:14:58,640 --> 00:15:00,090
+C’est du bleu.
+
+222
+00:15:01,780 --> 00:15:03,680
+Cette couleur s’appelle le bleu.
+
+223
+00:15:05,680 --> 00:15:06,900
+C’est quelle couleur ?
+
+224
+00:15:07,360 --> 00:15:08,330
+Dis-le.
+
+225
+00:15:11,960 --> 00:15:13,620
+C’est du rose.
+
+226
+00:15:14,720 --> 00:15:16,490
+Cette couleur s’appelle le rose.
+
+227
+00:15:19,460 --> 00:15:20,680
+C’est quelle couleur ?
+
+228
+00:15:21,110 --> 00:15:22,010
+Dis-le.
+
+229
+00:15:24,950 --> 00:15:26,580
+C’est du vert.
+
+230
+00:15:27,750 --> 00:15:29,530
+Cette couleur s’appelle le vert.
+
+231
+00:15:33,420 --> 00:15:34,620
+C’est quelle couleur ?
+
+232
+00:15:34,840 --> 00:15:35,740
+Dis-le.
+
+233
+00:15:38,140 --> 00:15:39,410
+C’est du noir.
+
+234
+00:15:40,710 --> 00:15:42,950
+Cette couleur s’appelle le noir.
+
+235
+00:15:45,070 --> 00:15:47,330
+Regardons maintenant le dessin en entier.
+
+236
+00:15:51,380 --> 00:15:56,960
+Retrouve la couleur qu’on te dit et indique quel objet est de cette couleur.
+
+237
+00:15:58,880 --> 00:16:00,910
+Où vois-tu de l’orange sur le dessin ?
+
+238
+00:16:02,000 --> 00:16:03,350
+Montre-le et dis-le.
+
+239
+00:16:05,330 --> 00:16:09,030
+L’orange… sur la porte de la maison.
+
+240
+00:16:09,750 --> 00:16:10,800
+La porte orange.
+
+241
+00:16:12,380 --> 00:16:14,290
+Où vois-tu du vert sur le dessin ?
+
+242
+00:16:16,000 --> 00:16:17,420
+Montre-le et dis-le.
+
+243
+00:16:18,340 --> 00:16:22,640
+Il y a du vert sur les feuilles de l’arbre et dans l’herbe.
+
+244
+00:16:23,140 --> 00:16:25,570
+Les feuilles et l’herbe sont vertes.
+
+245
+00:16:27,360 --> 00:16:29,250
+Où vois-tu du rose sur le dessin ?
+
+246
+00:16:30,320 --> 00:16:31,790
+Montre-le et dis-le.
+
+247
+00:16:33,360 --> 00:16:34,720
+Le rose, sur la fleur.
+
+248
+00:16:34,980 --> 00:16:38,560
+La fleur du milieu est rose. Juste au milieu.
+
+249
+00:16:40,010 --> 00:16:41,840
+Où vois-tu du blanc sur le dessin ?
+
+250
+00:16:42,330 --> 00:16:43,710
+Montre-le et dis-le.
+
+251
+00:16:46,100 --> 00:16:47,840
+Le blanc, c’est le nuage.
+
+252
+00:16:49,000 --> 00:16:51,100
+Le nuage là-haut est blanc.
+
+253
+00:16:54,390 --> 00:16:56,210
+Où vois-tu du bleu sur le dessin ?
+
+254
+00:16:56,940 --> 00:16:58,290
+Montre-le et dis-le.
+
+255
+00:16:59,260 --> 00:17:02,230
+Il y a du bleu dans le lac et dans le ciel.
+
+256
+00:17:03,170 --> 00:17:05,010
+Le lac et le ciel sont bleus.
+
+257
+00:17:06,470 --> 00:17:08,470
+Où vois-tu du violet sur le dessin ?
+
+258
+00:17:09,710 --> 00:17:11,140
+Montre-le et dis-le.
+
+259
+00:17:14,000 --> 00:17:15,440
+Le violet, sur la fleur.
+
+260
+00:17:16,140 --> 00:17:17,920
+La fleur de droite est violette.
+
+261
+00:17:20,410 --> 00:17:22,360
+Où vois-tu du rouge sur le dessin ?
+
+262
+00:17:23,010 --> 00:17:24,380
+Montre-le et dis-le.
+
+263
+00:17:25,930 --> 00:17:28,620
+Le rouge… sur le toit de la maison.
+
+264
+00:17:30,320 --> 00:17:31,460
+Le toit rouge.
+
+265
+00:17:33,570 --> 00:17:35,510
+Où vois-tu du jaune sur le dessin ?
+
+266
+00:17:36,180 --> 00:17:37,560
+Montre-le et dis-le.
+
+267
+00:17:39,610 --> 00:17:41,490
+Le jaune, sur la fleur.
+
+268
+00:17:42,440 --> 00:17:44,100
+La fleur de gauche est jaune.
+
+269
+00:17:45,920 --> 00:17:47,810
+Où vois-tu du noir sur le dessin ?
+
+270
+00:17:49,060 --> 00:17:50,650
+Montre-le et dis-le.
+
+271
+00:17:53,230 --> 00:17:55,890
+Le noir, c’est le corbeau sur la branche.
+
+272
+00:17:57,110 --> 00:17:58,780
+Le corbeau est noir.
+
+273
+00:18:02,120 --> 00:18:04,360
+Quelle est ta couleur préférée ?
+
+274
+00:18:08,800 --> 00:18:10,140
+« Ma couleur préférée… »
+
+275
+00:18:10,230 --> 00:18:11,750
+Complète la phrase.
+
+276
+00:18:12,910 --> 00:18:17,800
+Ma couleur préférée, c’est le jaune.
+
+277
+00:18:19,290 --> 00:18:21,440
+Ta réponse peut être différente.
+
+278
+00:18:22,480 --> 00:18:25,080
+Chacun peut avoir sa couleur préférée.
+
+279
+00:18:26,360 --> 00:18:27,580
+Regarde autour de toi.
+
+280
+00:18:33,040 --> 00:18:37,200
+Trouve un objet d’une couleur que tu aimes et dis de quelle couleur il est.
+
+281
+00:18:39,690 --> 00:18:43,020
+Ela et Mavi ont rendu ses couleurs au village.
+
+282
+00:18:47,270 --> 00:18:49,490
+Maintenant, fais ton propre dessin
+
+283
+00:18:49,830 --> 00:18:52,150
+et parle des couleurs que tu as utilisées.
+
